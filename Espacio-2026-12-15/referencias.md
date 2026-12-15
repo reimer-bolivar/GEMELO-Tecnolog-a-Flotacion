@@ -1,0 +1,26 @@
+# Directorio de fuentes
+
+- [JIN](https://www.jinpengmining.com/gold.html)
+- [XIN](https://www.xinhaimining.com/dynamic/gold)
+- [MET](https://www.metso.com/commodities/gold/)
+- [FLS](https://fls.com/en/equipment/precious-metal-recovery/gravity-concentration)
+- [FAL](https://www.seprosystems.com/sepro-products/concentrators/)
+- [MUL](https://www.multotec.com/en/mineral-processing-plants)
+- [CON](https://consep.com.au/gold-and-mineral-processing/)
+- [GEK](https://www.gekkos.com/processes/)
+- [BIO](https://www.metso.com/portfolio/biox-process/)
+- [ALB](https://www.glencoretechnology.com/en/technologies/albion-process)
+- [REF](https://www.metso.com/insights/blog/mining-and-metals/complete-process-and-equipment-solutions-for-refractory-gold-treatment/)
+- [ADR](https://www.metso.com/portfolio/elution-and-goldroom-plant/)
+- [SOR](https://www.tomra.com/mining/media-center/customer-stories/vertex-minerals-gold-laser-sorting)
+- [ACA](https://www.tandfonline.com/doi/full/10.1080/08827508.2024.2395824)
+- [NAS](https://www.nationalacademies.org/read/26643/chapter/5)
+- [ICMI](https://cyanidecode.org/about-the-cyanide-code/the-cyanide-code/)
+- [GISTM](https://globaltailingsreview.org/global-industry-standard/)
+- [IFC](https://www.ifc.org/en/insights-reports/general-environmental-health-and-safety-guidelines/ehs-guidelines-oil-gas-mining)
+- [ISO](https://www.iso.org/management-system-standards-list.html)
+- [VID](https://labs.seprosystems.com/resources/)
+- [VKN](https://www.youtube.com/watch?v=4_2Pldf934U)
+- [CUR](https://training.gekkos.com/courses/courses-intensive-leaching-of-gold-ilr/)
+
+Proveedores mencionados por láminas, pendientes de homologación específica: HZE, ZOOMJO, HC Machinery, CITIC HIC, Weir, Kemix, Ansac/Stantil, APT, JXSC, Beckhoff, Metrohm, Thermo Fisher, Malvern Panalytical, Endress+Hauser, Grundfos, SGS y ALS.

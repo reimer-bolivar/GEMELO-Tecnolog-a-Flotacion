@@ -1,0 +1,794 @@
+﻿Tecnología,Nombre,Etapa,Nombre etapa,TAG,Activo,Ficha,Estado,Fuentes
+T01,Lavado aluvial,T01-E01,Recepción y alimentación,T01-E01-01,Patio ROM,FT-T01-E01-01,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E01,Recepción y alimentación,T01-E01-02,tolva,FT-T01-E01-02,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E01,Recepción y alimentación,T01-E01-03,alimentador,FT-T01-E01-03,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E01,Recepción y alimentación,T01-E01-04,báscula,FT-T01-E01-04,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E02,Lavado y deslamado,T01-E02-01,Trommel,FT-T01-E02-01,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E02,Lavado y deslamado,T01-E02-02,lavador,FT-T01-E02-02,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E02,Lavado y deslamado,T01-E02-03,criba,FT-T01-E02-03,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E02,Lavado y deslamado,T01-E02-04,bomba,FT-T01-E02-04,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E02,Lavado y deslamado,T01-E02-05,distribuidor,FT-T01-E02-05,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E03,Concentración en canal,T01-E03-01,Canal gravimétrico,FT-T01-E03-01,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E03,Concentración en canal,T01-E03-02,distribuidor,FT-T01-E03-02,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E03,Concentración en canal,T01-E03-03,revestimiento,FT-T01-E03-03,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E03,Concentración en canal,T01-E03-04,colector,FT-T01-E03-04,Pendiente OEM,JIN XIN MET
+T01,Lavado aluvial,T01-E04,Relaves y agua,T01-E04-01,Espesador,FT-T01-E04-01,Pendiente OEM,GISTM IFC
+T01,Lavado aluvial,T01-E04,Relaves y agua,T01-E04-02,filtro,FT-T01-E04-02,Pendiente OEM,GISTM IFC
+T01,Lavado aluvial,T01-E04,Relaves y agua,T01-E04-03,bombas,FT-T01-E04-03,Pendiente OEM,GISTM IFC
+T01,Lavado aluvial,T01-E04,Relaves y agua,T01-E04-04,tanque de agua recuperada,FT-T01-E04-04,Pendiente OEM,GISTM IFC
+T01,Lavado aluvial,T01-E04,Relaves y agua,T01-E04-05,instalación de relaves,FT-T01-E04-05,Pendiente OEM,GISTM IFC
+T01,Lavado aluvial,T01-E05,Servicios transversales,T01-E05-01,Subestación,FT-T01-E05-01,Pendiente OEM,ISO IFC
+T01,Lavado aluvial,T01-E05,Servicios transversales,T01-E05-02,MCC,FT-T01-E05-02,Pendiente OEM,ISO IFC
+T01,Lavado aluvial,T01-E05,Servicios transversales,T01-E05-03,PLC/SCADA,FT-T01-E05-03,Pendiente OEM,ISO IFC
+T01,Lavado aluvial,T01-E05,Servicios transversales,T01-E05-04,laboratorio,FT-T01-E05-04,Pendiente OEM,ISO IFC
+T01,Lavado aluvial,T01-E05,Servicios transversales,T01-E05-05,taller,FT-T01-E05-05,Pendiente OEM,ISO IFC
+T01,Lavado aluvial,T01-E05,Servicios transversales,T01-E05-06,sistemas de emergencia,FT-T01-E05-06,Pendiente OEM,ISO IFC
+T02,Jig,T02-E01,Recepción y alimentación,T02-E01-01,Patio ROM,FT-T02-E01-01,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E01,Recepción y alimentación,T02-E01-02,tolva,FT-T02-E01-02,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E01,Recepción y alimentación,T02-E01-03,alimentador,FT-T02-E01-03,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E01,Recepción y alimentación,T02-E01-04,báscula,FT-T02-E01-04,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E02,Trituración y cribado,T02-E02-01,Trituradora primaria,FT-T02-E02-01,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E02,Trituración y cribado,T02-E02-02,trituradora secundaria,FT-T02-E02-02,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E02,Trituración y cribado,T02-E02-03,criba,FT-T02-E02-03,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E02,Trituración y cribado,T02-E02-04,transportador,FT-T02-E02-04,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E02,Trituración y cribado,T02-E02-05,detector de metales,FT-T02-E02-05,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E03,Concentración por jig,T02-E03-01,Jig,FT-T02-E03-01,Pendiente OEM,JIN MUL
+T02,Jig,T02-E03,Concentración por jig,T02-E03-02,distribuidor,FT-T02-E03-02,Pendiente OEM,JIN MUL
+T02,Jig,T02-E03,Concentración por jig,T02-E03-03,criba de protección,FT-T02-E03-03,Pendiente OEM,JIN MUL
+T02,Jig,T02-E03,Concentración por jig,T02-E03-04,bomba de agua,FT-T02-E03-04,Pendiente OEM,JIN MUL
+T02,Jig,T02-E04,"Espesamiento, filtrado y despacho de concentrado",T02-E04-01,Espesador,FT-T02-E04-01,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E04,"Espesamiento, filtrado y despacho de concentrado",T02-E04-02,filtro prensa,FT-T02-E04-02,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E04,"Espesamiento, filtrado y despacho de concentrado",T02-E04-03,tanque,FT-T02-E04-03,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E04,"Espesamiento, filtrado y despacho de concentrado",T02-E04-04,báscula,FT-T02-E04-04,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E04,"Espesamiento, filtrado y despacho de concentrado",T02-E04-05,almacén,FT-T02-E04-05,Pendiente OEM,JIN XIN MET
+T02,Jig,T02-E05,Relaves y agua,T02-E05-01,Espesador,FT-T02-E05-01,Pendiente OEM,GISTM IFC
+T02,Jig,T02-E05,Relaves y agua,T02-E05-02,filtro,FT-T02-E05-02,Pendiente OEM,GISTM IFC
+T02,Jig,T02-E05,Relaves y agua,T02-E05-03,bombas,FT-T02-E05-03,Pendiente OEM,GISTM IFC
+T02,Jig,T02-E05,Relaves y agua,T02-E05-04,tanque de agua recuperada,FT-T02-E05-04,Pendiente OEM,GISTM IFC
+T02,Jig,T02-E05,Relaves y agua,T02-E05-05,instalación de relaves,FT-T02-E05-05,Pendiente OEM,GISTM IFC
+T02,Jig,T02-E06,Servicios transversales,T02-E06-01,Subestación,FT-T02-E06-01,Pendiente OEM,ISO IFC
+T02,Jig,T02-E06,Servicios transversales,T02-E06-02,MCC,FT-T02-E06-02,Pendiente OEM,ISO IFC
+T02,Jig,T02-E06,Servicios transversales,T02-E06-03,PLC/SCADA,FT-T02-E06-03,Pendiente OEM,ISO IFC
+T02,Jig,T02-E06,Servicios transversales,T02-E06-04,laboratorio,FT-T02-E06-04,Pendiente OEM,ISO IFC
+T02,Jig,T02-E06,Servicios transversales,T02-E06-05,taller,FT-T02-E06-05,Pendiente OEM,ISO IFC
+T02,Jig,T02-E06,Servicios transversales,T02-E06-06,sistemas de emergencia,FT-T02-E06-06,Pendiente OEM,ISO IFC
+T03,Mesa vibratoria,T03-E01,Recepción y alimentación,T03-E01-01,Patio ROM,FT-T03-E01-01,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E01,Recepción y alimentación,T03-E01-02,tolva,FT-T03-E01-02,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E01,Recepción y alimentación,T03-E01-03,alimentador,FT-T03-E01-03,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E01,Recepción y alimentación,T03-E01-04,báscula,FT-T03-E01-04,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E02,Molienda y clasificación,T03-E02-01,Molino,FT-T03-E02-01,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E02,Molienda y clasificación,T03-E02-02,hidrociclones,FT-T03-E02-02,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E02,Molienda y clasificación,T03-E02-03,bomba de pulpa,FT-T03-E02-03,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E02,Molienda y clasificación,T03-E02-04,sumidero,FT-T03-E02-04,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E02,Molienda y clasificación,T03-E02-05,instrumentación de densidad,FT-T03-E02-05,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E03,Limpieza en mesa vibratoria,T03-E03-01,Mesa vibratoria,FT-T03-E03-01,Pendiente OEM,JIN XIN
+T03,Mesa vibratoria,T03-E03,Limpieza en mesa vibratoria,T03-E03-02,distribuidor,FT-T03-E03-02,Pendiente OEM,JIN XIN
+T03,Mesa vibratoria,T03-E03,Limpieza en mesa vibratoria,T03-E03-03,colectores,FT-T03-E03-03,Pendiente OEM,JIN XIN
+T03,Mesa vibratoria,T03-E03,Limpieza en mesa vibratoria,T03-E03-04,bomba,FT-T03-E03-04,Pendiente OEM,JIN XIN
+T03,Mesa vibratoria,T03-E04,"Espesamiento, filtrado y despacho de concentrado",T03-E04-01,Espesador,FT-T03-E04-01,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E04,"Espesamiento, filtrado y despacho de concentrado",T03-E04-02,filtro prensa,FT-T03-E04-02,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E04,"Espesamiento, filtrado y despacho de concentrado",T03-E04-03,tanque,FT-T03-E04-03,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E04,"Espesamiento, filtrado y despacho de concentrado",T03-E04-04,báscula,FT-T03-E04-04,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E04,"Espesamiento, filtrado y despacho de concentrado",T03-E04-05,almacén,FT-T03-E04-05,Pendiente OEM,JIN XIN MET
+T03,Mesa vibratoria,T03-E05,Relaves y agua,T03-E05-01,Espesador,FT-T03-E05-01,Pendiente OEM,GISTM IFC
+T03,Mesa vibratoria,T03-E05,Relaves y agua,T03-E05-02,filtro,FT-T03-E05-02,Pendiente OEM,GISTM IFC
+T03,Mesa vibratoria,T03-E05,Relaves y agua,T03-E05-03,bombas,FT-T03-E05-03,Pendiente OEM,GISTM IFC
+T03,Mesa vibratoria,T03-E05,Relaves y agua,T03-E05-04,tanque de agua recuperada,FT-T03-E05-04,Pendiente OEM,GISTM IFC
+T03,Mesa vibratoria,T03-E05,Relaves y agua,T03-E05-05,instalación de relaves,FT-T03-E05-05,Pendiente OEM,GISTM IFC
+T03,Mesa vibratoria,T03-E06,Servicios transversales,T03-E06-01,Subestación,FT-T03-E06-01,Pendiente OEM,ISO IFC
+T03,Mesa vibratoria,T03-E06,Servicios transversales,T03-E06-02,MCC,FT-T03-E06-02,Pendiente OEM,ISO IFC
+T03,Mesa vibratoria,T03-E06,Servicios transversales,T03-E06-03,PLC/SCADA,FT-T03-E06-03,Pendiente OEM,ISO IFC
+T03,Mesa vibratoria,T03-E06,Servicios transversales,T03-E06-04,laboratorio,FT-T03-E06-04,Pendiente OEM,ISO IFC
+T03,Mesa vibratoria,T03-E06,Servicios transversales,T03-E06-05,taller,FT-T03-E06-05,Pendiente OEM,ISO IFC
+T03,Mesa vibratoria,T03-E06,Servicios transversales,T03-E06-06,sistemas de emergencia,FT-T03-E06-06,Pendiente OEM,ISO IFC
+T04,Espirales LL,T04-E01,Recepción y alimentación,T04-E01-01,Patio ROM,FT-T04-E01-01,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E01,Recepción y alimentación,T04-E01-02,tolva,FT-T04-E01-02,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E01,Recepción y alimentación,T04-E01-03,alimentador,FT-T04-E01-03,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E01,Recepción y alimentación,T04-E01-04,báscula,FT-T04-E01-04,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E02,Molienda y clasificación,T04-E02-01,Molino,FT-T04-E02-01,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E02,Molienda y clasificación,T04-E02-02,hidrociclones,FT-T04-E02-02,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E02,Molienda y clasificación,T04-E02-03,bomba de pulpa,FT-T04-E02-03,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E02,Molienda y clasificación,T04-E02-04,sumidero,FT-T04-E02-04,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E02,Molienda y clasificación,T04-E02-05,instrumentación de densidad,FT-T04-E02-05,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E03,Concentración en espirales,T04-E03-01,Banco de espirales,FT-T04-E03-01,Pendiente OEM,MUL
+T04,Espirales LL,T04-E03,Concentración en espirales,T04-E03-02,distribuidor,FT-T04-E03-02,Pendiente OEM,MUL
+T04,Espirales LL,T04-E03,Concentración en espirales,T04-E03-03,colectores,FT-T04-E03-03,Pendiente OEM,MUL
+T04,Espirales LL,T04-E03,Concentración en espirales,T04-E03-04,bomba,FT-T04-E03-04,Pendiente OEM,MUL
+T04,Espirales LL,T04-E04,"Espesamiento, filtrado y despacho de concentrado",T04-E04-01,Espesador,FT-T04-E04-01,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E04,"Espesamiento, filtrado y despacho de concentrado",T04-E04-02,filtro prensa,FT-T04-E04-02,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E04,"Espesamiento, filtrado y despacho de concentrado",T04-E04-03,tanque,FT-T04-E04-03,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E04,"Espesamiento, filtrado y despacho de concentrado",T04-E04-04,báscula,FT-T04-E04-04,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E04,"Espesamiento, filtrado y despacho de concentrado",T04-E04-05,almacén,FT-T04-E04-05,Pendiente OEM,JIN XIN MET
+T04,Espirales LL,T04-E05,Relaves y agua,T04-E05-01,Espesador,FT-T04-E05-01,Pendiente OEM,GISTM IFC
+T04,Espirales LL,T04-E05,Relaves y agua,T04-E05-02,filtro,FT-T04-E05-02,Pendiente OEM,GISTM IFC
+T04,Espirales LL,T04-E05,Relaves y agua,T04-E05-03,bombas,FT-T04-E05-03,Pendiente OEM,GISTM IFC
+T04,Espirales LL,T04-E05,Relaves y agua,T04-E05-04,tanque de agua recuperada,FT-T04-E05-04,Pendiente OEM,GISTM IFC
+T04,Espirales LL,T04-E05,Relaves y agua,T04-E05-05,instalación de relaves,FT-T04-E05-05,Pendiente OEM,GISTM IFC
+T04,Espirales LL,T04-E06,Servicios transversales,T04-E06-01,Subestación,FT-T04-E06-01,Pendiente OEM,ISO IFC
+T04,Espirales LL,T04-E06,Servicios transversales,T04-E06-02,MCC,FT-T04-E06-02,Pendiente OEM,ISO IFC
+T04,Espirales LL,T04-E06,Servicios transversales,T04-E06-03,PLC/SCADA,FT-T04-E06-03,Pendiente OEM,ISO IFC
+T04,Espirales LL,T04-E06,Servicios transversales,T04-E06-04,laboratorio,FT-T04-E06-04,Pendiente OEM,ISO IFC
+T04,Espirales LL,T04-E06,Servicios transversales,T04-E06-05,taller,FT-T04-E06-05,Pendiente OEM,ISO IFC
+T04,Espirales LL,T04-E06,Servicios transversales,T04-E06-06,sistemas de emergencia,FT-T04-E06-06,Pendiente OEM,ISO IFC
+T05,Knelson semicontinuo,T05-E01,Recepción y alimentación,T05-E01-01,Patio ROM,FT-T05-E01-01,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E01,Recepción y alimentación,T05-E01-02,tolva,FT-T05-E01-02,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E01,Recepción y alimentación,T05-E01-03,alimentador,FT-T05-E01-03,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E01,Recepción y alimentación,T05-E01-04,báscula,FT-T05-E01-04,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E02,Molienda y clasificación,T05-E02-01,Molino,FT-T05-E02-01,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E02,Molienda y clasificación,T05-E02-02,hidrociclones,FT-T05-E02-02,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E02,Molienda y clasificación,T05-E02-03,bomba de pulpa,FT-T05-E02-03,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E02,Molienda y clasificación,T05-E02-04,sumidero,FT-T05-E02-04,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E02,Molienda y clasificación,T05-E02-05,instrumentación de densidad,FT-T05-E02-05,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E03,Concentración Knelson semicontinua,T05-E03-01,Concentrador Knelson,FT-T05-E03-01,Pendiente OEM,FLS CON VKN ACA
+T05,Knelson semicontinuo,T05-E03,Concentración Knelson semicontinua,T05-E03-02,criba de protección,FT-T05-E03-02,Pendiente OEM,FLS CON VKN ACA
+T05,Knelson semicontinuo,T05-E03,Concentración Knelson semicontinua,T05-E03-03,sistema de agua,FT-T05-E03-03,Pendiente OEM,FLS CON VKN ACA
+T05,Knelson semicontinuo,T05-E03,Concentración Knelson semicontinua,T05-E03-04,colector,FT-T05-E03-04,Pendiente OEM,FLS CON VKN ACA
+T05,Knelson semicontinuo,T05-E04,"Espesamiento, filtrado y despacho de concentrado",T05-E04-01,Espesador,FT-T05-E04-01,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E04,"Espesamiento, filtrado y despacho de concentrado",T05-E04-02,filtro prensa,FT-T05-E04-02,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E04,"Espesamiento, filtrado y despacho de concentrado",T05-E04-03,tanque,FT-T05-E04-03,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E04,"Espesamiento, filtrado y despacho de concentrado",T05-E04-04,báscula,FT-T05-E04-04,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E04,"Espesamiento, filtrado y despacho de concentrado",T05-E04-05,almacén,FT-T05-E04-05,Pendiente OEM,JIN XIN MET
+T05,Knelson semicontinuo,T05-E05,Relaves y agua,T05-E05-01,Espesador,FT-T05-E05-01,Pendiente OEM,GISTM IFC
+T05,Knelson semicontinuo,T05-E05,Relaves y agua,T05-E05-02,filtro,FT-T05-E05-02,Pendiente OEM,GISTM IFC
+T05,Knelson semicontinuo,T05-E05,Relaves y agua,T05-E05-03,bombas,FT-T05-E05-03,Pendiente OEM,GISTM IFC
+T05,Knelson semicontinuo,T05-E05,Relaves y agua,T05-E05-04,tanque de agua recuperada,FT-T05-E05-04,Pendiente OEM,GISTM IFC
+T05,Knelson semicontinuo,T05-E05,Relaves y agua,T05-E05-05,instalación de relaves,FT-T05-E05-05,Pendiente OEM,GISTM IFC
+T05,Knelson semicontinuo,T05-E06,Servicios transversales,T05-E06-01,Subestación,FT-T05-E06-01,Pendiente OEM,ISO IFC
+T05,Knelson semicontinuo,T05-E06,Servicios transversales,T05-E06-02,MCC,FT-T05-E06-02,Pendiente OEM,ISO IFC
+T05,Knelson semicontinuo,T05-E06,Servicios transversales,T05-E06-03,PLC/SCADA,FT-T05-E06-03,Pendiente OEM,ISO IFC
+T05,Knelson semicontinuo,T05-E06,Servicios transversales,T05-E06-04,laboratorio,FT-T05-E06-04,Pendiente OEM,ISO IFC
+T05,Knelson semicontinuo,T05-E06,Servicios transversales,T05-E06-05,taller,FT-T05-E06-05,Pendiente OEM,ISO IFC
+T05,Knelson semicontinuo,T05-E06,Servicios transversales,T05-E06-06,sistemas de emergencia,FT-T05-E06-06,Pendiente OEM,ISO IFC
+T06,Knelson CVD,T06-E01,Recepción y alimentación,T06-E01-01,Patio ROM,FT-T06-E01-01,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E01,Recepción y alimentación,T06-E01-02,tolva,FT-T06-E01-02,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E01,Recepción y alimentación,T06-E01-03,alimentador,FT-T06-E01-03,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E01,Recepción y alimentación,T06-E01-04,báscula,FT-T06-E01-04,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E02,Molienda y clasificación,T06-E02-01,Molino,FT-T06-E02-01,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E02,Molienda y clasificación,T06-E02-02,hidrociclones,FT-T06-E02-02,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E02,Molienda y clasificación,T06-E02-03,bomba de pulpa,FT-T06-E02-03,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E02,Molienda y clasificación,T06-E02-04,sumidero,FT-T06-E02-04,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E02,Molienda y clasificación,T06-E02-05,instrumentación de densidad,FT-T06-E02-05,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E03,Concentración Knelson CVD,T06-E03-01,Concentrador CVD,FT-T06-E03-01,Pendiente OEM,FLS
+T06,Knelson CVD,T06-E03,Concentración Knelson CVD,T06-E03-02,distribuidor,FT-T06-E03-02,Pendiente OEM,FLS
+T06,Knelson CVD,T06-E03,Concentración Knelson CVD,T06-E03-03,válvulas de descarga,FT-T06-E03-03,Pendiente OEM,FLS
+T06,Knelson CVD,T06-E03,Concentración Knelson CVD,T06-E03-04,control,FT-T06-E03-04,Pendiente OEM,FLS
+T06,Knelson CVD,T06-E04,"Espesamiento, filtrado y despacho de concentrado",T06-E04-01,Espesador,FT-T06-E04-01,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E04,"Espesamiento, filtrado y despacho de concentrado",T06-E04-02,filtro prensa,FT-T06-E04-02,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E04,"Espesamiento, filtrado y despacho de concentrado",T06-E04-03,tanque,FT-T06-E04-03,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E04,"Espesamiento, filtrado y despacho de concentrado",T06-E04-04,báscula,FT-T06-E04-04,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E04,"Espesamiento, filtrado y despacho de concentrado",T06-E04-05,almacén,FT-T06-E04-05,Pendiente OEM,JIN XIN MET
+T06,Knelson CVD,T06-E05,Relaves y agua,T06-E05-01,Espesador,FT-T06-E05-01,Pendiente OEM,GISTM IFC
+T06,Knelson CVD,T06-E05,Relaves y agua,T06-E05-02,filtro,FT-T06-E05-02,Pendiente OEM,GISTM IFC
+T06,Knelson CVD,T06-E05,Relaves y agua,T06-E05-03,bombas,FT-T06-E05-03,Pendiente OEM,GISTM IFC
+T06,Knelson CVD,T06-E05,Relaves y agua,T06-E05-04,tanque de agua recuperada,FT-T06-E05-04,Pendiente OEM,GISTM IFC
+T06,Knelson CVD,T06-E05,Relaves y agua,T06-E05-05,instalación de relaves,FT-T06-E05-05,Pendiente OEM,GISTM IFC
+T06,Knelson CVD,T06-E06,Servicios transversales,T06-E06-01,Subestación,FT-T06-E06-01,Pendiente OEM,ISO IFC
+T06,Knelson CVD,T06-E06,Servicios transversales,T06-E06-02,MCC,FT-T06-E06-02,Pendiente OEM,ISO IFC
+T06,Knelson CVD,T06-E06,Servicios transversales,T06-E06-03,PLC/SCADA,FT-T06-E06-03,Pendiente OEM,ISO IFC
+T06,Knelson CVD,T06-E06,Servicios transversales,T06-E06-04,laboratorio,FT-T06-E06-04,Pendiente OEM,ISO IFC
+T06,Knelson CVD,T06-E06,Servicios transversales,T06-E06-05,taller,FT-T06-E06-05,Pendiente OEM,ISO IFC
+T06,Knelson CVD,T06-E06,Servicios transversales,T06-E06-06,sistemas de emergencia,FT-T06-E06-06,Pendiente OEM,ISO IFC
+T07,Wet pan mill,T07-E01,Recepción y alimentación,T07-E01-01,Patio ROM,FT-T07-E01-01,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E01,Recepción y alimentación,T07-E01-02,tolva,FT-T07-E01-02,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E01,Recepción y alimentación,T07-E01-03,alimentador,FT-T07-E01-03,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E01,Recepción y alimentación,T07-E01-04,báscula,FT-T07-E01-04,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E02,Trituración y cribado,T07-E02-01,Trituradora primaria,FT-T07-E02-01,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E02,Trituración y cribado,T07-E02-02,trituradora secundaria,FT-T07-E02-02,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E02,Trituración y cribado,T07-E02-03,criba,FT-T07-E02-03,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E02,Trituración y cribado,T07-E02-04,transportador,FT-T07-E02-04,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E02,Trituración y cribado,T07-E02-05,detector de metales,FT-T07-E02-05,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E03,Molienda húmeda de ruedas,T07-E03-01,Wet pan mill,FT-T07-E03-01,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E03,Molienda húmeda de ruedas,T07-E03-02,motor,FT-T07-E03-02,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E03,Molienda húmeda de ruedas,T07-E03-03,transmisión,FT-T07-E03-03,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E03,Molienda húmeda de ruedas,T07-E03-04,clasificador,FT-T07-E03-04,Pendiente OEM,JIN XIN MET
+T07,Wet pan mill,T07-E04,Relaves y agua,T07-E04-01,Espesador,FT-T07-E04-01,Pendiente OEM,GISTM IFC
+T07,Wet pan mill,T07-E04,Relaves y agua,T07-E04-02,filtro,FT-T07-E04-02,Pendiente OEM,GISTM IFC
+T07,Wet pan mill,T07-E04,Relaves y agua,T07-E04-03,bombas,FT-T07-E04-03,Pendiente OEM,GISTM IFC
+T07,Wet pan mill,T07-E04,Relaves y agua,T07-E04-04,tanque de agua recuperada,FT-T07-E04-04,Pendiente OEM,GISTM IFC
+T07,Wet pan mill,T07-E04,Relaves y agua,T07-E04-05,instalación de relaves,FT-T07-E04-05,Pendiente OEM,GISTM IFC
+T07,Wet pan mill,T07-E05,Servicios transversales,T07-E05-01,Subestación,FT-T07-E05-01,Pendiente OEM,ISO IFC
+T07,Wet pan mill,T07-E05,Servicios transversales,T07-E05-02,MCC,FT-T07-E05-02,Pendiente OEM,ISO IFC
+T07,Wet pan mill,T07-E05,Servicios transversales,T07-E05-03,PLC/SCADA,FT-T07-E05-03,Pendiente OEM,ISO IFC
+T07,Wet pan mill,T07-E05,Servicios transversales,T07-E05-04,laboratorio,FT-T07-E05-04,Pendiente OEM,ISO IFC
+T07,Wet pan mill,T07-E05,Servicios transversales,T07-E05-05,taller,FT-T07-E05-05,Pendiente OEM,ISO IFC
+T07,Wet pan mill,T07-E05,Servicios transversales,T07-E05-06,sistemas de emergencia,FT-T07-E05-06,Pendiente OEM,ISO IFC
+T08,Flotación,T08-E01,Recepción y alimentación,T08-E01-01,Patio ROM,FT-T08-E01-01,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E01,Recepción y alimentación,T08-E01-02,tolva,FT-T08-E01-02,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E01,Recepción y alimentación,T08-E01-03,alimentador,FT-T08-E01-03,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E01,Recepción y alimentación,T08-E01-04,báscula,FT-T08-E01-04,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E02,Trituración y cribado,T08-E02-01,Trituradora primaria,FT-T08-E02-01,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E02,Trituración y cribado,T08-E02-02,trituradora secundaria,FT-T08-E02-02,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E02,Trituración y cribado,T08-E02-03,criba,FT-T08-E02-03,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E02,Trituración y cribado,T08-E02-04,transportador,FT-T08-E02-04,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E02,Trituración y cribado,T08-E02-05,detector de metales,FT-T08-E02-05,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E03,Molienda y clasificación,T08-E03-01,Molino,FT-T08-E03-01,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E03,Molienda y clasificación,T08-E03-02,hidrociclones,FT-T08-E03-02,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E03,Molienda y clasificación,T08-E03-03,bomba de pulpa,FT-T08-E03-03,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E03,Molienda y clasificación,T08-E03-04,sumidero,FT-T08-E03-04,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E03,Molienda y clasificación,T08-E03-05,instrumentación de densidad,FT-T08-E03-05,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E04,Acondicionamiento de pulpa,T08-E04-01,Tanque agitado,FT-T08-E04-01,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E04,Acondicionamiento de pulpa,T08-E04-02,bombas dosificadoras,FT-T08-E04-02,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E04,Acondicionamiento de pulpa,T08-E04-03,instrumentos,FT-T08-E04-03,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E04,Acondicionamiento de pulpa,T08-E04-04,contención,FT-T08-E04-04,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E05,Flotación rougher–scavenger–cleaner,T08-E05-01,Celdas rougher,FT-T08-E05-01,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E05,Flotación rougher–scavenger–cleaner,T08-E05-02,celdas scavenger,FT-T08-E05-02,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E05,Flotación rougher–scavenger–cleaner,T08-E05-03,celdas cleaner,FT-T08-E05-03,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E05,Flotación rougher–scavenger–cleaner,T08-E05-04,soplador,FT-T08-E05-04,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E05,Flotación rougher–scavenger–cleaner,T08-E05-05,bombas,FT-T08-E05-05,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E06,"Espesamiento, filtrado y despacho de concentrado",T08-E06-01,Espesador,FT-T08-E06-01,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E06,"Espesamiento, filtrado y despacho de concentrado",T08-E06-02,filtro prensa,FT-T08-E06-02,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E06,"Espesamiento, filtrado y despacho de concentrado",T08-E06-03,tanque,FT-T08-E06-03,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E06,"Espesamiento, filtrado y despacho de concentrado",T08-E06-04,báscula,FT-T08-E06-04,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E06,"Espesamiento, filtrado y despacho de concentrado",T08-E06-05,almacén,FT-T08-E06-05,Pendiente OEM,JIN XIN MET
+T08,Flotación,T08-E07,Relaves y agua,T08-E07-01,Espesador,FT-T08-E07-01,Pendiente OEM,GISTM IFC
+T08,Flotación,T08-E07,Relaves y agua,T08-E07-02,filtro,FT-T08-E07-02,Pendiente OEM,GISTM IFC
+T08,Flotación,T08-E07,Relaves y agua,T08-E07-03,bombas,FT-T08-E07-03,Pendiente OEM,GISTM IFC
+T08,Flotación,T08-E07,Relaves y agua,T08-E07-04,tanque de agua recuperada,FT-T08-E07-04,Pendiente OEM,GISTM IFC
+T08,Flotación,T08-E07,Relaves y agua,T08-E07-05,instalación de relaves,FT-T08-E07-05,Pendiente OEM,GISTM IFC
+T08,Flotación,T08-E08,Servicios transversales,T08-E08-01,Subestación,FT-T08-E08-01,Pendiente OEM,ISO IFC
+T08,Flotación,T08-E08,Servicios transversales,T08-E08-02,MCC,FT-T08-E08-02,Pendiente OEM,ISO IFC
+T08,Flotación,T08-E08,Servicios transversales,T08-E08-03,PLC/SCADA,FT-T08-E08-03,Pendiente OEM,ISO IFC
+T08,Flotación,T08-E08,Servicios transversales,T08-E08-04,laboratorio,FT-T08-E08-04,Pendiente OEM,ISO IFC
+T08,Flotación,T08-E08,Servicios transversales,T08-E08-05,taller,FT-T08-E08-05,Pendiente OEM,ISO IFC
+T08,Flotación,T08-E08,Servicios transversales,T08-E08-06,sistemas de emergencia,FT-T08-E08-06,Pendiente OEM,ISO IFC
+T09,CIP,T09-E01,Recepción y alimentación,T09-E01-01,Patio ROM,FT-T09-E01-01,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E01,Recepción y alimentación,T09-E01-02,tolva,FT-T09-E01-02,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E01,Recepción y alimentación,T09-E01-03,alimentador,FT-T09-E01-03,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E01,Recepción y alimentación,T09-E01-04,báscula,FT-T09-E01-04,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E02,Trituración y cribado,T09-E02-01,Trituradora primaria,FT-T09-E02-01,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E02,Trituración y cribado,T09-E02-02,trituradora secundaria,FT-T09-E02-02,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E02,Trituración y cribado,T09-E02-03,criba,FT-T09-E02-03,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E02,Trituración y cribado,T09-E02-04,transportador,FT-T09-E02-04,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E02,Trituración y cribado,T09-E02-05,detector de metales,FT-T09-E02-05,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E03,Molienda y clasificación,T09-E03-01,Molino,FT-T09-E03-01,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E03,Molienda y clasificación,T09-E03-02,hidrociclones,FT-T09-E03-02,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E03,Molienda y clasificación,T09-E03-03,bomba de pulpa,FT-T09-E03-03,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E03,Molienda y clasificación,T09-E03-04,sumidero,FT-T09-E03-04,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E03,Molienda y clasificación,T09-E03-05,instrumentación de densidad,FT-T09-E03-05,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E04,Acondicionamiento de pulpa,T09-E04-01,Tanque agitado,FT-T09-E04-01,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E04,Acondicionamiento de pulpa,T09-E04-02,bombas dosificadoras,FT-T09-E04-02,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E04,Acondicionamiento de pulpa,T09-E04-03,instrumentos,FT-T09-E04-03,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E04,Acondicionamiento de pulpa,T09-E04-04,contención,FT-T09-E04-04,Pendiente OEM,JIN XIN MET
+T09,CIP,T09-E05,Lixiviación industrial agitada,T09-E05-01,Reactores cerrados,FT-T09-E05-01,Pendiente OEM,MET XIN ICMI
+T09,CIP,T09-E05,Lixiviación industrial agitada,T09-E05-02,agitadores,FT-T09-E05-02,Pendiente OEM,MET XIN ICMI
+T09,CIP,T09-E05,Lixiviación industrial agitada,T09-E05-03,instrumentación,FT-T09-E05-03,Pendiente OEM,MET XIN ICMI
+T09,CIP,T09-E05,Lixiviación industrial agitada,T09-E05-04,contención,FT-T09-E05-04,Pendiente OEM,MET XIN ICMI
+T09,CIP,T09-E05,Lixiviación industrial agitada,T09-E05-05,sistemas de emergencia,FT-T09-E05-05,Pendiente OEM,MET XIN ICMI
+T09,CIP,T09-E06,Adsorción en carbón posterior a lixiviación,T09-E06-01,Tanques CIP,FT-T09-E06-01,Pendiente OEM,MET XIN ICMI
+T09,CIP,T09-E06,Adsorción en carbón posterior a lixiviación,T09-E06-02,cribas interetapa,FT-T09-E06-02,Pendiente OEM,MET XIN ICMI
+T09,CIP,T09-E06,Adsorción en carbón posterior a lixiviación,T09-E06-03,bombas,FT-T09-E06-03,Pendiente OEM,MET XIN ICMI
+T09,CIP,T09-E06,Adsorción en carbón posterior a lixiviación,T09-E06-04,cribas de seguridad,FT-T09-E06-04,Pendiente OEM,MET XIN ICMI
+T09,CIP,T09-E07,Relaves y agua,T09-E07-01,Espesador,FT-T09-E07-01,Pendiente OEM,GISTM IFC
+T09,CIP,T09-E07,Relaves y agua,T09-E07-02,filtro,FT-T09-E07-02,Pendiente OEM,GISTM IFC
+T09,CIP,T09-E07,Relaves y agua,T09-E07-03,bombas,FT-T09-E07-03,Pendiente OEM,GISTM IFC
+T09,CIP,T09-E07,Relaves y agua,T09-E07-04,tanque de agua recuperada,FT-T09-E07-04,Pendiente OEM,GISTM IFC
+T09,CIP,T09-E07,Relaves y agua,T09-E07-05,instalación de relaves,FT-T09-E07-05,Pendiente OEM,GISTM IFC
+T09,CIP,T09-E08,Servicios transversales,T09-E08-01,Subestación,FT-T09-E08-01,Pendiente OEM,ISO IFC
+T09,CIP,T09-E08,Servicios transversales,T09-E08-02,MCC,FT-T09-E08-02,Pendiente OEM,ISO IFC
+T09,CIP,T09-E08,Servicios transversales,T09-E08-03,PLC/SCADA,FT-T09-E08-03,Pendiente OEM,ISO IFC
+T09,CIP,T09-E08,Servicios transversales,T09-E08-04,laboratorio,FT-T09-E08-04,Pendiente OEM,ISO IFC
+T09,CIP,T09-E08,Servicios transversales,T09-E08-05,taller,FT-T09-E08-05,Pendiente OEM,ISO IFC
+T09,CIP,T09-E08,Servicios transversales,T09-E08-06,sistemas de emergencia,FT-T09-E08-06,Pendiente OEM,ISO IFC
+T10,CIL,T10-E01,Recepción y alimentación,T10-E01-01,Patio ROM,FT-T10-E01-01,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E01,Recepción y alimentación,T10-E01-02,tolva,FT-T10-E01-02,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E01,Recepción y alimentación,T10-E01-03,alimentador,FT-T10-E01-03,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E01,Recepción y alimentación,T10-E01-04,báscula,FT-T10-E01-04,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E02,Trituración y cribado,T10-E02-01,Trituradora primaria,FT-T10-E02-01,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E02,Trituración y cribado,T10-E02-02,trituradora secundaria,FT-T10-E02-02,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E02,Trituración y cribado,T10-E02-03,criba,FT-T10-E02-03,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E02,Trituración y cribado,T10-E02-04,transportador,FT-T10-E02-04,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E02,Trituración y cribado,T10-E02-05,detector de metales,FT-T10-E02-05,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E03,Molienda y clasificación,T10-E03-01,Molino,FT-T10-E03-01,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E03,Molienda y clasificación,T10-E03-02,hidrociclones,FT-T10-E03-02,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E03,Molienda y clasificación,T10-E03-03,bomba de pulpa,FT-T10-E03-03,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E03,Molienda y clasificación,T10-E03-04,sumidero,FT-T10-E03-04,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E03,Molienda y clasificación,T10-E03-05,instrumentación de densidad,FT-T10-E03-05,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E04,Acondicionamiento de pulpa,T10-E04-01,Tanque agitado,FT-T10-E04-01,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E04,Acondicionamiento de pulpa,T10-E04-02,bombas dosificadoras,FT-T10-E04-02,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E04,Acondicionamiento de pulpa,T10-E04-03,instrumentos,FT-T10-E04-03,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E04,Acondicionamiento de pulpa,T10-E04-04,contención,FT-T10-E04-04,Pendiente OEM,JIN XIN MET
+T10,CIL,T10-E05,Lixiviación y adsorción simultáneas,T10-E05-01,Reactores CIL,FT-T10-E05-01,Pendiente OEM,MET XIN ICMI
+T10,CIL,T10-E05,Lixiviación y adsorción simultáneas,T10-E05-02,agitadores,FT-T10-E05-02,Pendiente OEM,MET XIN ICMI
+T10,CIL,T10-E05,Lixiviación y adsorción simultáneas,T10-E05-03,cribas interetapa,FT-T10-E05-03,Pendiente OEM,MET XIN ICMI
+T10,CIL,T10-E05,Lixiviación y adsorción simultáneas,T10-E05-04,bombas,FT-T10-E05-04,Pendiente OEM,MET XIN ICMI
+T10,CIL,T10-E05,Lixiviación y adsorción simultáneas,T10-E05-05,instrumentación,FT-T10-E05-05,Pendiente OEM,MET XIN ICMI
+T10,CIL,T10-E06,Relaves y agua,T10-E06-01,Espesador,FT-T10-E06-01,Pendiente OEM,GISTM IFC
+T10,CIL,T10-E06,Relaves y agua,T10-E06-02,filtro,FT-T10-E06-02,Pendiente OEM,GISTM IFC
+T10,CIL,T10-E06,Relaves y agua,T10-E06-03,bombas,FT-T10-E06-03,Pendiente OEM,GISTM IFC
+T10,CIL,T10-E06,Relaves y agua,T10-E06-04,tanque de agua recuperada,FT-T10-E06-04,Pendiente OEM,GISTM IFC
+T10,CIL,T10-E06,Relaves y agua,T10-E06-05,instalación de relaves,FT-T10-E06-05,Pendiente OEM,GISTM IFC
+T10,CIL,T10-E07,Servicios transversales,T10-E07-01,Subestación,FT-T10-E07-01,Pendiente OEM,ISO IFC
+T10,CIL,T10-E07,Servicios transversales,T10-E07-02,MCC,FT-T10-E07-02,Pendiente OEM,ISO IFC
+T10,CIL,T10-E07,Servicios transversales,T10-E07-03,PLC/SCADA,FT-T10-E07-03,Pendiente OEM,ISO IFC
+T10,CIL,T10-E07,Servicios transversales,T10-E07-04,laboratorio,FT-T10-E07-04,Pendiente OEM,ISO IFC
+T10,CIL,T10-E07,Servicios transversales,T10-E07-05,taller,FT-T10-E07-05,Pendiente OEM,ISO IFC
+T10,CIL,T10-E07,Servicios transversales,T10-E07-06,sistemas de emergencia,FT-T10-E07-06,Pendiente OEM,ISO IFC
+T11,Pilas + CIC,T11-E01,Recepción y alimentación,T11-E01-01,Patio ROM,FT-T11-E01-01,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E01,Recepción y alimentación,T11-E01-02,tolva,FT-T11-E01-02,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E01,Recepción y alimentación,T11-E01-03,alimentador,FT-T11-E01-03,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E01,Recepción y alimentación,T11-E01-04,báscula,FT-T11-E01-04,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E02,Trituración y cribado,T11-E02-01,Trituradora primaria,FT-T11-E02-01,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E02,Trituración y cribado,T11-E02-02,trituradora secundaria,FT-T11-E02-02,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E02,Trituración y cribado,T11-E02-03,criba,FT-T11-E02-03,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E02,Trituración y cribado,T11-E02-04,transportador,FT-T11-E02-04,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E02,Trituración y cribado,T11-E02-05,detector de metales,FT-T11-E02-05,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E03,Aglomeración y preparación,T11-E03-01,Tambor aglomerador,FT-T11-E03-01,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E03,Aglomeración y preparación,T11-E03-02,alimentador,FT-T11-E03-02,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E03,Aglomeración y preparación,T11-E03-03,transportadores,FT-T11-E03-03,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E03,Aglomeración y preparación,T11-E03-04,sistema de apilamiento,FT-T11-E03-04,Pendiente OEM,JIN XIN MET
+T11,Pilas + CIC,T11-E04,Lixiviación en pilas,T11-E04-01,Plataforma impermeabilizada,FT-T11-E04-01,Pendiente OEM,JIN XIN ICMI
+T11,Pilas + CIC,T11-E04,Lixiviación en pilas,T11-E04-02,drenaje,FT-T11-E04-02,Pendiente OEM,JIN XIN ICMI
+T11,Pilas + CIC,T11-E04,Lixiviación en pilas,T11-E04-03,distribución de solución,FT-T11-E04-03,Pendiente OEM,JIN XIN ICMI
+T11,Pilas + CIC,T11-E04,Lixiviación en pilas,T11-E04-04,instrumentación,FT-T11-E04-04,Pendiente OEM,JIN XIN ICMI
+T11,Pilas + CIC,T11-E05,Gestión de soluciones,T11-E05-01,Pozas,FT-T11-E05-01,Pendiente OEM,ICMI IFC
+T11,Pilas + CIC,T11-E05,Gestión de soluciones,T11-E05-02,bombas,FT-T11-E05-02,Pendiente OEM,ICMI IFC
+T11,Pilas + CIC,T11-E05,Gestión de soluciones,T11-E05-03,tuberías,FT-T11-E05-03,Pendiente OEM,ICMI IFC
+T11,Pilas + CIC,T11-E05,Gestión de soluciones,T11-E05-04,detección de fugas,FT-T11-E05-04,Pendiente OEM,ICMI IFC
+T11,Pilas + CIC,T11-E05,Gestión de soluciones,T11-E05-05,instrumentación,FT-T11-E05-05,Pendiente OEM,ICMI IFC
+T11,Pilas + CIC,T11-E06,Adsorción en columnas,T11-E06-01,Columnas de carbón,FT-T11-E06-01,Pendiente OEM,MET ICMI
+T11,Pilas + CIC,T11-E06,Adsorción en columnas,T11-E06-02,cribas,FT-T11-E06-02,Pendiente OEM,MET ICMI
+T11,Pilas + CIC,T11-E06,Adsorción en columnas,T11-E06-03,bombas,FT-T11-E06-03,Pendiente OEM,MET ICMI
+T11,Pilas + CIC,T11-E06,Adsorción en columnas,T11-E06-04,colectores,FT-T11-E06-04,Pendiente OEM,MET ICMI
+T11,Pilas + CIC,T11-E07,Relaves y agua,T11-E07-01,Espesador,FT-T11-E07-01,Pendiente OEM,GISTM IFC
+T11,Pilas + CIC,T11-E07,Relaves y agua,T11-E07-02,filtro,FT-T11-E07-02,Pendiente OEM,GISTM IFC
+T11,Pilas + CIC,T11-E07,Relaves y agua,T11-E07-03,bombas,FT-T11-E07-03,Pendiente OEM,GISTM IFC
+T11,Pilas + CIC,T11-E07,Relaves y agua,T11-E07-04,tanque de agua recuperada,FT-T11-E07-04,Pendiente OEM,GISTM IFC
+T11,Pilas + CIC,T11-E07,Relaves y agua,T11-E07-05,instalación de relaves,FT-T11-E07-05,Pendiente OEM,GISTM IFC
+T11,Pilas + CIC,T11-E08,Servicios transversales,T11-E08-01,Subestación,FT-T11-E08-01,Pendiente OEM,ISO IFC
+T11,Pilas + CIC,T11-E08,Servicios transversales,T11-E08-02,MCC,FT-T11-E08-02,Pendiente OEM,ISO IFC
+T11,Pilas + CIC,T11-E08,Servicios transversales,T11-E08-03,PLC/SCADA,FT-T11-E08-03,Pendiente OEM,ISO IFC
+T11,Pilas + CIC,T11-E08,Servicios transversales,T11-E08-04,laboratorio,FT-T11-E08-04,Pendiente OEM,ISO IFC
+T11,Pilas + CIC,T11-E08,Servicios transversales,T11-E08-05,taller,FT-T11-E08-05,Pendiente OEM,ISO IFC
+T11,Pilas + CIC,T11-E08,Servicios transversales,T11-E08-06,sistemas de emergencia,FT-T11-E08-06,Pendiente OEM,ISO IFC
+T12,Bateas + CIC,T12-E01,Recepción y alimentación,T12-E01-01,Patio ROM,FT-T12-E01-01,Pendiente OEM,JIN XIN MET
+T12,Bateas + CIC,T12-E01,Recepción y alimentación,T12-E01-02,tolva,FT-T12-E01-02,Pendiente OEM,JIN XIN MET
+T12,Bateas + CIC,T12-E01,Recepción y alimentación,T12-E01-03,alimentador,FT-T12-E01-03,Pendiente OEM,JIN XIN MET
+T12,Bateas + CIC,T12-E01,Recepción y alimentación,T12-E01-04,báscula,FT-T12-E01-04,Pendiente OEM,JIN XIN MET
+T12,Bateas + CIC,T12-E02,Trituración y cribado,T12-E02-01,Trituradora primaria,FT-T12-E02-01,Pendiente OEM,JIN XIN MET
+T12,Bateas + CIC,T12-E02,Trituración y cribado,T12-E02-02,trituradora secundaria,FT-T12-E02-02,Pendiente OEM,JIN XIN MET
+T12,Bateas + CIC,T12-E02,Trituración y cribado,T12-E02-03,criba,FT-T12-E02-03,Pendiente OEM,JIN XIN MET
+T12,Bateas + CIC,T12-E02,Trituración y cribado,T12-E02-04,transportador,FT-T12-E02-04,Pendiente OEM,JIN XIN MET
+T12,Bateas + CIC,T12-E02,Trituración y cribado,T12-E02-05,detector de metales,FT-T12-E02-05,Pendiente OEM,JIN XIN MET
+T12,Bateas + CIC,T12-E03,Lixiviación en bateas,T12-E03-01,Bateas,FT-T12-E03-01,Pendiente OEM,JIN ICMI
+T12,Bateas + CIC,T12-E03,Lixiviación en bateas,T12-E03-02,drenajes,FT-T12-E03-02,Pendiente OEM,JIN ICMI
+T12,Bateas + CIC,T12-E03,Lixiviación en bateas,T12-E03-03,colectores,FT-T12-E03-03,Pendiente OEM,JIN ICMI
+T12,Bateas + CIC,T12-E03,Lixiviación en bateas,T12-E03-04,bombas,FT-T12-E03-04,Pendiente OEM,JIN ICMI
+T12,Bateas + CIC,T12-E03,Lixiviación en bateas,T12-E03-05,contención,FT-T12-E03-05,Pendiente OEM,JIN ICMI
+T12,Bateas + CIC,T12-E04,Gestión de soluciones,T12-E04-01,Pozas,FT-T12-E04-01,Pendiente OEM,ICMI IFC
+T12,Bateas + CIC,T12-E04,Gestión de soluciones,T12-E04-02,bombas,FT-T12-E04-02,Pendiente OEM,ICMI IFC
+T12,Bateas + CIC,T12-E04,Gestión de soluciones,T12-E04-03,tuberías,FT-T12-E04-03,Pendiente OEM,ICMI IFC
+T12,Bateas + CIC,T12-E04,Gestión de soluciones,T12-E04-04,detección de fugas,FT-T12-E04-04,Pendiente OEM,ICMI IFC
+T12,Bateas + CIC,T12-E04,Gestión de soluciones,T12-E04-05,instrumentación,FT-T12-E04-05,Pendiente OEM,ICMI IFC
+T12,Bateas + CIC,T12-E05,Adsorción en columnas,T12-E05-01,Columnas de carbón,FT-T12-E05-01,Pendiente OEM,MET ICMI
+T12,Bateas + CIC,T12-E05,Adsorción en columnas,T12-E05-02,cribas,FT-T12-E05-02,Pendiente OEM,MET ICMI
+T12,Bateas + CIC,T12-E05,Adsorción en columnas,T12-E05-03,bombas,FT-T12-E05-03,Pendiente OEM,MET ICMI
+T12,Bateas + CIC,T12-E05,Adsorción en columnas,T12-E05-04,colectores,FT-T12-E05-04,Pendiente OEM,MET ICMI
+T12,Bateas + CIC,T12-E06,Relaves y agua,T12-E06-01,Espesador,FT-T12-E06-01,Pendiente OEM,GISTM IFC
+T12,Bateas + CIC,T12-E06,Relaves y agua,T12-E06-02,filtro,FT-T12-E06-02,Pendiente OEM,GISTM IFC
+T12,Bateas + CIC,T12-E06,Relaves y agua,T12-E06-03,bombas,FT-T12-E06-03,Pendiente OEM,GISTM IFC
+T12,Bateas + CIC,T12-E06,Relaves y agua,T12-E06-04,tanque de agua recuperada,FT-T12-E06-04,Pendiente OEM,GISTM IFC
+T12,Bateas + CIC,T12-E06,Relaves y agua,T12-E06-05,instalación de relaves,FT-T12-E06-05,Pendiente OEM,GISTM IFC
+T12,Bateas + CIC,T12-E07,Servicios transversales,T12-E07-01,Subestación,FT-T12-E07-01,Pendiente OEM,ISO IFC
+T12,Bateas + CIC,T12-E07,Servicios transversales,T12-E07-02,MCC,FT-T12-E07-02,Pendiente OEM,ISO IFC
+T12,Bateas + CIC,T12-E07,Servicios transversales,T12-E07-03,PLC/SCADA,FT-T12-E07-03,Pendiente OEM,ISO IFC
+T12,Bateas + CIC,T12-E07,Servicios transversales,T12-E07-04,laboratorio,FT-T12-E07-04,Pendiente OEM,ISO IFC
+T12,Bateas + CIC,T12-E07,Servicios transversales,T12-E07-05,taller,FT-T12-E07-05,Pendiente OEM,ISO IFC
+T12,Bateas + CIC,T12-E07,Servicios transversales,T12-E07-06,sistemas de emergencia,FT-T12-E07-06,Pendiente OEM,ISO IFC
+T13,Tratamiento intensivo de concentrados,T13-E01,Tratamiento intensivo de concentrados,T13-E01-01,Módulo industrial cerrado,FT-T13-E01-01,Pendiente OEM,CON GEK CUR
+T13,Tratamiento intensivo de concentrados,T13-E01,Tratamiento intensivo de concentrados,T13-E01-02,separación sólido-líquido,FT-T13-E01-02,Pendiente OEM,CON GEK CUR
+T13,Tratamiento intensivo de concentrados,T13-E01,Tratamiento intensivo de concentrados,T13-E01-03,instrumentación,FT-T13-E01-03,Pendiente OEM,CON GEK CUR
+T13,Tratamiento intensivo de concentrados,T13-E01,Tratamiento intensivo de concentrados,T13-E01-04,contención,FT-T13-E01-04,Pendiente OEM,CON GEK CUR
+T13,Tratamiento intensivo de concentrados,T13-E02,Lavado y separación sólido-líquido,T13-E02-01,Espesadores CCD,FT-T13-E02-01,Pendiente OEM,JIN XIN MET
+T13,Tratamiento intensivo de concentrados,T13-E02,Lavado y separación sólido-líquido,T13-E02-02,bombas,FT-T13-E02-02,Pendiente OEM,JIN XIN MET
+T13,Tratamiento intensivo de concentrados,T13-E02,Lavado y separación sólido-líquido,T13-E02-03,tanques,FT-T13-E02-03,Pendiente OEM,JIN XIN MET
+T13,Tratamiento intensivo de concentrados,T13-E02,Lavado y separación sólido-líquido,T13-E02-04,filtros,FT-T13-E02-04,Pendiente OEM,JIN XIN MET
+T13,Tratamiento intensivo de concentrados,T13-E03,Relaves y agua,T13-E03-01,Espesador,FT-T13-E03-01,Pendiente OEM,GISTM IFC
+T13,Tratamiento intensivo de concentrados,T13-E03,Relaves y agua,T13-E03-02,filtro,FT-T13-E03-02,Pendiente OEM,GISTM IFC
+T13,Tratamiento intensivo de concentrados,T13-E03,Relaves y agua,T13-E03-03,bombas,FT-T13-E03-03,Pendiente OEM,GISTM IFC
+T13,Tratamiento intensivo de concentrados,T13-E03,Relaves y agua,T13-E03-04,tanque de agua recuperada,FT-T13-E03-04,Pendiente OEM,GISTM IFC
+T13,Tratamiento intensivo de concentrados,T13-E03,Relaves y agua,T13-E03-05,instalación de relaves,FT-T13-E03-05,Pendiente OEM,GISTM IFC
+T13,Tratamiento intensivo de concentrados,T13-E04,Servicios transversales,T13-E04-01,Subestación,FT-T13-E04-01,Pendiente OEM,ISO IFC
+T13,Tratamiento intensivo de concentrados,T13-E04,Servicios transversales,T13-E04-02,MCC,FT-T13-E04-02,Pendiente OEM,ISO IFC
+T13,Tratamiento intensivo de concentrados,T13-E04,Servicios transversales,T13-E04-03,PLC/SCADA,FT-T13-E04-03,Pendiente OEM,ISO IFC
+T13,Tratamiento intensivo de concentrados,T13-E04,Servicios transversales,T13-E04-04,laboratorio,FT-T13-E04-04,Pendiente OEM,ISO IFC
+T13,Tratamiento intensivo de concentrados,T13-E04,Servicios transversales,T13-E04-05,taller,FT-T13-E04-05,Pendiente OEM,ISO IFC
+T13,Tratamiento intensivo de concentrados,T13-E04,Servicios transversales,T13-E04-06,sistemas de emergencia,FT-T13-E04-06,Pendiente OEM,ISO IFC
+T14,Merrill–Crowe,T14-E01,Lavado y separación sólido-líquido,T14-E01-01,Espesadores CCD,FT-T14-E01-01,Pendiente OEM,JIN XIN MET
+T14,Merrill–Crowe,T14-E01,Lavado y separación sólido-líquido,T14-E01-02,bombas,FT-T14-E01-02,Pendiente OEM,JIN XIN MET
+T14,Merrill–Crowe,T14-E01,Lavado y separación sólido-líquido,T14-E01-03,tanques,FT-T14-E01-03,Pendiente OEM,JIN XIN MET
+T14,Merrill–Crowe,T14-E01,Lavado y separación sólido-líquido,T14-E01-04,filtros,FT-T14-E01-04,Pendiente OEM,JIN XIN MET
+T14,Merrill–Crowe,T14-E02,Recuperación Merrill–Crowe,T14-E02-01,Módulo de clarificación,FT-T14-E02-01,Pendiente OEM,NAS MET
+T14,Merrill–Crowe,T14-E02,Recuperación Merrill–Crowe,T14-E02-02,sistema de desaireación,FT-T14-E02-02,Pendiente OEM,NAS MET
+T14,Merrill–Crowe,T14-E02,Recuperación Merrill–Crowe,T14-E02-03,módulo de precipitación,FT-T14-E02-03,Pendiente OEM,NAS MET
+T14,Merrill–Crowe,T14-E02,Recuperación Merrill–Crowe,T14-E02-04,filtro,FT-T14-E02-04,Pendiente OEM,NAS MET
+T14,Merrill–Crowe,T14-E03,Fundición y despacho,T14-E03-01,Horno,FT-T14-E03-01,Pendiente OEM,ADR
+T14,Merrill–Crowe,T14-E03,Fundición y despacho,T14-E03-02,extracción localizada,FT-T14-E03-02,Pendiente OEM,ADR
+T14,Merrill–Crowe,T14-E03,Fundición y despacho,T14-E03-03,moldes,FT-T14-E03-03,Pendiente OEM,ADR
+T14,Merrill–Crowe,T14-E03,Fundición y despacho,T14-E03-04,báscula,FT-T14-E03-04,Pendiente OEM,ADR
+T14,Merrill–Crowe,T14-E03,Fundición y despacho,T14-E03-05,bóveda,FT-T14-E03-05,Pendiente OEM,ADR
+T14,Merrill–Crowe,T14-E04,Relaves y agua,T14-E04-01,Espesador,FT-T14-E04-01,Pendiente OEM,GISTM IFC
+T14,Merrill–Crowe,T14-E04,Relaves y agua,T14-E04-02,filtro,FT-T14-E04-02,Pendiente OEM,GISTM IFC
+T14,Merrill–Crowe,T14-E04,Relaves y agua,T14-E04-03,bombas,FT-T14-E04-03,Pendiente OEM,GISTM IFC
+T14,Merrill–Crowe,T14-E04,Relaves y agua,T14-E04-04,tanque de agua recuperada,FT-T14-E04-04,Pendiente OEM,GISTM IFC
+T14,Merrill–Crowe,T14-E04,Relaves y agua,T14-E04-05,instalación de relaves,FT-T14-E04-05,Pendiente OEM,GISTM IFC
+T14,Merrill–Crowe,T14-E05,Servicios transversales,T14-E05-01,Subestación,FT-T14-E05-01,Pendiente OEM,ISO IFC
+T14,Merrill–Crowe,T14-E05,Servicios transversales,T14-E05-02,MCC,FT-T14-E05-02,Pendiente OEM,ISO IFC
+T14,Merrill–Crowe,T14-E05,Servicios transversales,T14-E05-03,PLC/SCADA,FT-T14-E05-03,Pendiente OEM,ISO IFC
+T14,Merrill–Crowe,T14-E05,Servicios transversales,T14-E05-04,laboratorio,FT-T14-E05-04,Pendiente OEM,ISO IFC
+T14,Merrill–Crowe,T14-E05,Servicios transversales,T14-E05-05,taller,FT-T14-E05-05,Pendiente OEM,ISO IFC
+T14,Merrill–Crowe,T14-E05,Servicios transversales,T14-E05-06,sistemas de emergencia,FT-T14-E05-06,Pendiente OEM,ISO IFC
+T15,Gravedad + flotación,T15-E01,Recepción y alimentación,T15-E01-01,Patio ROM,FT-T15-E01-01,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E01,Recepción y alimentación,T15-E01-02,tolva,FT-T15-E01-02,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E01,Recepción y alimentación,T15-E01-03,alimentador,FT-T15-E01-03,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E01,Recepción y alimentación,T15-E01-04,báscula,FT-T15-E01-04,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E02,Trituración y cribado,T15-E02-01,Trituradora primaria,FT-T15-E02-01,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E02,Trituración y cribado,T15-E02-02,trituradora secundaria,FT-T15-E02-02,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E02,Trituración y cribado,T15-E02-03,criba,FT-T15-E02-03,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E02,Trituración y cribado,T15-E02-04,transportador,FT-T15-E02-04,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E02,Trituración y cribado,T15-E02-05,detector de metales,FT-T15-E02-05,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E03,Molienda y clasificación,T15-E03-01,Molino,FT-T15-E03-01,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E03,Molienda y clasificación,T15-E03-02,hidrociclones,FT-T15-E03-02,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E03,Molienda y clasificación,T15-E03-03,bomba de pulpa,FT-T15-E03-03,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E03,Molienda y clasificación,T15-E03-04,sumidero,FT-T15-E03-04,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E03,Molienda y clasificación,T15-E03-05,instrumentación de densidad,FT-T15-E03-05,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E04,Concentración Knelson semicontinua,T15-E04-01,Concentrador Knelson,FT-T15-E04-01,Pendiente OEM,FLS CON VKN ACA
+T15,Gravedad + flotación,T15-E04,Concentración Knelson semicontinua,T15-E04-02,criba de protección,FT-T15-E04-02,Pendiente OEM,FLS CON VKN ACA
+T15,Gravedad + flotación,T15-E04,Concentración Knelson semicontinua,T15-E04-03,sistema de agua,FT-T15-E04-03,Pendiente OEM,FLS CON VKN ACA
+T15,Gravedad + flotación,T15-E04,Concentración Knelson semicontinua,T15-E04-04,colector,FT-T15-E04-04,Pendiente OEM,FLS CON VKN ACA
+T15,Gravedad + flotación,T15-E05,Acondicionamiento de pulpa,T15-E05-01,Tanque agitado,FT-T15-E05-01,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E05,Acondicionamiento de pulpa,T15-E05-02,bombas dosificadoras,FT-T15-E05-02,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E05,Acondicionamiento de pulpa,T15-E05-03,instrumentos,FT-T15-E05-03,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E05,Acondicionamiento de pulpa,T15-E05-04,contención,FT-T15-E05-04,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E06,Flotación rougher–scavenger–cleaner,T15-E06-01,Celdas rougher,FT-T15-E06-01,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E06,Flotación rougher–scavenger–cleaner,T15-E06-02,celdas scavenger,FT-T15-E06-02,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E06,Flotación rougher–scavenger–cleaner,T15-E06-03,celdas cleaner,FT-T15-E06-03,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E06,Flotación rougher–scavenger–cleaner,T15-E06-04,soplador,FT-T15-E06-04,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E06,Flotación rougher–scavenger–cleaner,T15-E06-05,bombas,FT-T15-E06-05,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E07,"Espesamiento, filtrado y despacho de concentrado",T15-E07-01,Espesador,FT-T15-E07-01,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E07,"Espesamiento, filtrado y despacho de concentrado",T15-E07-02,filtro prensa,FT-T15-E07-02,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E07,"Espesamiento, filtrado y despacho de concentrado",T15-E07-03,tanque,FT-T15-E07-03,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E07,"Espesamiento, filtrado y despacho de concentrado",T15-E07-04,báscula,FT-T15-E07-04,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E07,"Espesamiento, filtrado y despacho de concentrado",T15-E07-05,almacén,FT-T15-E07-05,Pendiente OEM,JIN XIN MET
+T15,Gravedad + flotación,T15-E08,Relaves y agua,T15-E08-01,Espesador,FT-T15-E08-01,Pendiente OEM,GISTM IFC
+T15,Gravedad + flotación,T15-E08,Relaves y agua,T15-E08-02,filtro,FT-T15-E08-02,Pendiente OEM,GISTM IFC
+T15,Gravedad + flotación,T15-E08,Relaves y agua,T15-E08-03,bombas,FT-T15-E08-03,Pendiente OEM,GISTM IFC
+T15,Gravedad + flotación,T15-E08,Relaves y agua,T15-E08-04,tanque de agua recuperada,FT-T15-E08-04,Pendiente OEM,GISTM IFC
+T15,Gravedad + flotación,T15-E08,Relaves y agua,T15-E08-05,instalación de relaves,FT-T15-E08-05,Pendiente OEM,GISTM IFC
+T15,Gravedad + flotación,T15-E09,Servicios transversales,T15-E09-01,Subestación,FT-T15-E09-01,Pendiente OEM,ISO IFC
+T15,Gravedad + flotación,T15-E09,Servicios transversales,T15-E09-02,MCC,FT-T15-E09-02,Pendiente OEM,ISO IFC
+T15,Gravedad + flotación,T15-E09,Servicios transversales,T15-E09-03,PLC/SCADA,FT-T15-E09-03,Pendiente OEM,ISO IFC
+T15,Gravedad + flotación,T15-E09,Servicios transversales,T15-E09-04,laboratorio,FT-T15-E09-04,Pendiente OEM,ISO IFC
+T15,Gravedad + flotación,T15-E09,Servicios transversales,T15-E09-05,taller,FT-T15-E09-05,Pendiente OEM,ISO IFC
+T15,Gravedad + flotación,T15-E09,Servicios transversales,T15-E09-06,sistemas de emergencia,FT-T15-E09-06,Pendiente OEM,ISO IFC
+T16,Gravedad + CIP,T16-E01,Recepción y alimentación,T16-E01-01,Patio ROM,FT-T16-E01-01,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E01,Recepción y alimentación,T16-E01-02,tolva,FT-T16-E01-02,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E01,Recepción y alimentación,T16-E01-03,alimentador,FT-T16-E01-03,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E01,Recepción y alimentación,T16-E01-04,báscula,FT-T16-E01-04,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E02,Trituración y cribado,T16-E02-01,Trituradora primaria,FT-T16-E02-01,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E02,Trituración y cribado,T16-E02-02,trituradora secundaria,FT-T16-E02-02,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E02,Trituración y cribado,T16-E02-03,criba,FT-T16-E02-03,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E02,Trituración y cribado,T16-E02-04,transportador,FT-T16-E02-04,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E02,Trituración y cribado,T16-E02-05,detector de metales,FT-T16-E02-05,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E03,Molienda y clasificación,T16-E03-01,Molino,FT-T16-E03-01,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E03,Molienda y clasificación,T16-E03-02,hidrociclones,FT-T16-E03-02,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E03,Molienda y clasificación,T16-E03-03,bomba de pulpa,FT-T16-E03-03,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E03,Molienda y clasificación,T16-E03-04,sumidero,FT-T16-E03-04,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E03,Molienda y clasificación,T16-E03-05,instrumentación de densidad,FT-T16-E03-05,Pendiente OEM,JIN XIN MET
+T16,Gravedad + CIP,T16-E04,Concentración Knelson semicontinua,T16-E04-01,Concentrador Knelson,FT-T16-E04-01,Pendiente OEM,FLS CON VKN ACA
+T16,Gravedad + CIP,T16-E04,Concentración Knelson semicontinua,T16-E04-02,criba de protección,FT-T16-E04-02,Pendiente OEM,FLS CON VKN ACA
+T16,Gravedad + CIP,T16-E04,Concentración Knelson semicontinua,T16-E04-03,sistema de agua,FT-T16-E04-03,Pendiente OEM,FLS CON VKN ACA
+T16,Gravedad + CIP,T16-E04,Concentración Knelson semicontinua,T16-E04-04,colector,FT-T16-E04-04,Pendiente OEM,FLS CON VKN ACA
+T16,Gravedad + CIP,T16-E05,Lixiviación industrial agitada,T16-E05-01,Reactores cerrados,FT-T16-E05-01,Pendiente OEM,MET XIN ICMI
+T16,Gravedad + CIP,T16-E05,Lixiviación industrial agitada,T16-E05-02,agitadores,FT-T16-E05-02,Pendiente OEM,MET XIN ICMI
+T16,Gravedad + CIP,T16-E05,Lixiviación industrial agitada,T16-E05-03,instrumentación,FT-T16-E05-03,Pendiente OEM,MET XIN ICMI
+T16,Gravedad + CIP,T16-E05,Lixiviación industrial agitada,T16-E05-04,contención,FT-T16-E05-04,Pendiente OEM,MET XIN ICMI
+T16,Gravedad + CIP,T16-E05,Lixiviación industrial agitada,T16-E05-05,sistemas de emergencia,FT-T16-E05-05,Pendiente OEM,MET XIN ICMI
+T16,Gravedad + CIP,T16-E06,Adsorción en carbón posterior a lixiviación,T16-E06-01,Tanques CIP,FT-T16-E06-01,Pendiente OEM,MET XIN ICMI
+T16,Gravedad + CIP,T16-E06,Adsorción en carbón posterior a lixiviación,T16-E06-02,cribas interetapa,FT-T16-E06-02,Pendiente OEM,MET XIN ICMI
+T16,Gravedad + CIP,T16-E06,Adsorción en carbón posterior a lixiviación,T16-E06-03,bombas,FT-T16-E06-03,Pendiente OEM,MET XIN ICMI
+T16,Gravedad + CIP,T16-E06,Adsorción en carbón posterior a lixiviación,T16-E06-04,cribas de seguridad,FT-T16-E06-04,Pendiente OEM,MET XIN ICMI
+T16,Gravedad + CIP,T16-E07,Relaves y agua,T16-E07-01,Espesador,FT-T16-E07-01,Pendiente OEM,GISTM IFC
+T16,Gravedad + CIP,T16-E07,Relaves y agua,T16-E07-02,filtro,FT-T16-E07-02,Pendiente OEM,GISTM IFC
+T16,Gravedad + CIP,T16-E07,Relaves y agua,T16-E07-03,bombas,FT-T16-E07-03,Pendiente OEM,GISTM IFC
+T16,Gravedad + CIP,T16-E07,Relaves y agua,T16-E07-04,tanque de agua recuperada,FT-T16-E07-04,Pendiente OEM,GISTM IFC
+T16,Gravedad + CIP,T16-E07,Relaves y agua,T16-E07-05,instalación de relaves,FT-T16-E07-05,Pendiente OEM,GISTM IFC
+T16,Gravedad + CIP,T16-E08,Servicios transversales,T16-E08-01,Subestación,FT-T16-E08-01,Pendiente OEM,ISO IFC
+T16,Gravedad + CIP,T16-E08,Servicios transversales,T16-E08-02,MCC,FT-T16-E08-02,Pendiente OEM,ISO IFC
+T16,Gravedad + CIP,T16-E08,Servicios transversales,T16-E08-03,PLC/SCADA,FT-T16-E08-03,Pendiente OEM,ISO IFC
+T16,Gravedad + CIP,T16-E08,Servicios transversales,T16-E08-04,laboratorio,FT-T16-E08-04,Pendiente OEM,ISO IFC
+T16,Gravedad + CIP,T16-E08,Servicios transversales,T16-E08-05,taller,FT-T16-E08-05,Pendiente OEM,ISO IFC
+T16,Gravedad + CIP,T16-E08,Servicios transversales,T16-E08-06,sistemas de emergencia,FT-T16-E08-06,Pendiente OEM,ISO IFC
+T17,Gravedad + CIL,T17-E01,Recepción y alimentación,T17-E01-01,Patio ROM,FT-T17-E01-01,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E01,Recepción y alimentación,T17-E01-02,tolva,FT-T17-E01-02,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E01,Recepción y alimentación,T17-E01-03,alimentador,FT-T17-E01-03,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E01,Recepción y alimentación,T17-E01-04,báscula,FT-T17-E01-04,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E02,Trituración y cribado,T17-E02-01,Trituradora primaria,FT-T17-E02-01,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E02,Trituración y cribado,T17-E02-02,trituradora secundaria,FT-T17-E02-02,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E02,Trituración y cribado,T17-E02-03,criba,FT-T17-E02-03,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E02,Trituración y cribado,T17-E02-04,transportador,FT-T17-E02-04,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E02,Trituración y cribado,T17-E02-05,detector de metales,FT-T17-E02-05,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E03,Molienda y clasificación,T17-E03-01,Molino,FT-T17-E03-01,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E03,Molienda y clasificación,T17-E03-02,hidrociclones,FT-T17-E03-02,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E03,Molienda y clasificación,T17-E03-03,bomba de pulpa,FT-T17-E03-03,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E03,Molienda y clasificación,T17-E03-04,sumidero,FT-T17-E03-04,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E03,Molienda y clasificación,T17-E03-05,instrumentación de densidad,FT-T17-E03-05,Pendiente OEM,JIN XIN MET
+T17,Gravedad + CIL,T17-E04,Concentración Knelson semicontinua,T17-E04-01,Concentrador Knelson,FT-T17-E04-01,Pendiente OEM,FLS CON VKN ACA
+T17,Gravedad + CIL,T17-E04,Concentración Knelson semicontinua,T17-E04-02,criba de protección,FT-T17-E04-02,Pendiente OEM,FLS CON VKN ACA
+T17,Gravedad + CIL,T17-E04,Concentración Knelson semicontinua,T17-E04-03,sistema de agua,FT-T17-E04-03,Pendiente OEM,FLS CON VKN ACA
+T17,Gravedad + CIL,T17-E04,Concentración Knelson semicontinua,T17-E04-04,colector,FT-T17-E04-04,Pendiente OEM,FLS CON VKN ACA
+T17,Gravedad + CIL,T17-E05,Lixiviación y adsorción simultáneas,T17-E05-01,Reactores CIL,FT-T17-E05-01,Pendiente OEM,MET XIN ICMI
+T17,Gravedad + CIL,T17-E05,Lixiviación y adsorción simultáneas,T17-E05-02,agitadores,FT-T17-E05-02,Pendiente OEM,MET XIN ICMI
+T17,Gravedad + CIL,T17-E05,Lixiviación y adsorción simultáneas,T17-E05-03,cribas interetapa,FT-T17-E05-03,Pendiente OEM,MET XIN ICMI
+T17,Gravedad + CIL,T17-E05,Lixiviación y adsorción simultáneas,T17-E05-04,bombas,FT-T17-E05-04,Pendiente OEM,MET XIN ICMI
+T17,Gravedad + CIL,T17-E05,Lixiviación y adsorción simultáneas,T17-E05-05,instrumentación,FT-T17-E05-05,Pendiente OEM,MET XIN ICMI
+T17,Gravedad + CIL,T17-E06,Relaves y agua,T17-E06-01,Espesador,FT-T17-E06-01,Pendiente OEM,GISTM IFC
+T17,Gravedad + CIL,T17-E06,Relaves y agua,T17-E06-02,filtro,FT-T17-E06-02,Pendiente OEM,GISTM IFC
+T17,Gravedad + CIL,T17-E06,Relaves y agua,T17-E06-03,bombas,FT-T17-E06-03,Pendiente OEM,GISTM IFC
+T17,Gravedad + CIL,T17-E06,Relaves y agua,T17-E06-04,tanque de agua recuperada,FT-T17-E06-04,Pendiente OEM,GISTM IFC
+T17,Gravedad + CIL,T17-E06,Relaves y agua,T17-E06-05,instalación de relaves,FT-T17-E06-05,Pendiente OEM,GISTM IFC
+T17,Gravedad + CIL,T17-E07,Servicios transversales,T17-E07-01,Subestación,FT-T17-E07-01,Pendiente OEM,ISO IFC
+T17,Gravedad + CIL,T17-E07,Servicios transversales,T17-E07-02,MCC,FT-T17-E07-02,Pendiente OEM,ISO IFC
+T17,Gravedad + CIL,T17-E07,Servicios transversales,T17-E07-03,PLC/SCADA,FT-T17-E07-03,Pendiente OEM,ISO IFC
+T17,Gravedad + CIL,T17-E07,Servicios transversales,T17-E07-04,laboratorio,FT-T17-E07-04,Pendiente OEM,ISO IFC
+T17,Gravedad + CIL,T17-E07,Servicios transversales,T17-E07-05,taller,FT-T17-E07-05,Pendiente OEM,ISO IFC
+T17,Gravedad + CIL,T17-E07,Servicios transversales,T17-E07-06,sistemas de emergencia,FT-T17-E07-06,Pendiente OEM,ISO IFC
+T18,Recuperación final Zadra,T18-E01,Elución Zadra,T18-E01-01,Módulo de elución,FT-T18-E01-01,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E01,Elución Zadra,T18-E01-02,columnas,FT-T18-E01-02,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E01,Elución Zadra,T18-E01-03,intercambiador,FT-T18-E01-03,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E01,Elución Zadra,T18-E01-04,instrumentación,FT-T18-E01-04,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E02,Electroobtención,T18-E02-01,Celdas,FT-T18-E02-01,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E02,Electroobtención,T18-E02-02,rectificador,FT-T18-E02-02,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E02,Electroobtención,T18-E02-03,tanque,FT-T18-E02-03,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E02,Electroobtención,T18-E02-04,ventilación,FT-T18-E02-04,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E02,Electroobtención,T18-E02-05,filtros,FT-T18-E02-05,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E03,Regeneración de carbón,T18-E03-01,Horno de regeneración,FT-T18-E03-01,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E03,Regeneración de carbón,T18-E03-02,enfriador,FT-T18-E03-02,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E03,Regeneración de carbón,T18-E03-03,criba,FT-T18-E03-03,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E03,Regeneración de carbón,T18-E03-04,transportador,FT-T18-E03-04,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E04,Fundición y despacho,T18-E04-01,Horno,FT-T18-E04-01,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E04,Fundición y despacho,T18-E04-02,extracción localizada,FT-T18-E04-02,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E04,Fundición y despacho,T18-E04-03,moldes,FT-T18-E04-03,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E04,Fundición y despacho,T18-E04-04,báscula,FT-T18-E04-04,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E04,Fundición y despacho,T18-E04-05,bóveda,FT-T18-E04-05,Pendiente OEM,ADR
+T18,Recuperación final Zadra,T18-E05,Servicios transversales,T18-E05-01,Subestación,FT-T18-E05-01,Pendiente OEM,ISO IFC
+T18,Recuperación final Zadra,T18-E05,Servicios transversales,T18-E05-02,MCC,FT-T18-E05-02,Pendiente OEM,ISO IFC
+T18,Recuperación final Zadra,T18-E05,Servicios transversales,T18-E05-03,PLC/SCADA,FT-T18-E05-03,Pendiente OEM,ISO IFC
+T18,Recuperación final Zadra,T18-E05,Servicios transversales,T18-E05-04,laboratorio,FT-T18-E05-04,Pendiente OEM,ISO IFC
+T18,Recuperación final Zadra,T18-E05,Servicios transversales,T18-E05-05,taller,FT-T18-E05-05,Pendiente OEM,ISO IFC
+T18,Recuperación final Zadra,T18-E05,Servicios transversales,T18-E05-06,sistemas de emergencia,FT-T18-E05-06,Pendiente OEM,ISO IFC
+T19,Ore sorting,T19-E01,Recepción y alimentación,T19-E01-01,Patio ROM,FT-T19-E01-01,Pendiente OEM,JIN XIN MET
+T19,Ore sorting,T19-E01,Recepción y alimentación,T19-E01-02,tolva,FT-T19-E01-02,Pendiente OEM,JIN XIN MET
+T19,Ore sorting,T19-E01,Recepción y alimentación,T19-E01-03,alimentador,FT-T19-E01-03,Pendiente OEM,JIN XIN MET
+T19,Ore sorting,T19-E01,Recepción y alimentación,T19-E01-04,báscula,FT-T19-E01-04,Pendiente OEM,JIN XIN MET
+T19,Ore sorting,T19-E02,Trituración y cribado,T19-E02-01,Trituradora primaria,FT-T19-E02-01,Pendiente OEM,JIN XIN MET
+T19,Ore sorting,T19-E02,Trituración y cribado,T19-E02-02,trituradora secundaria,FT-T19-E02-02,Pendiente OEM,JIN XIN MET
+T19,Ore sorting,T19-E02,Trituración y cribado,T19-E02-03,criba,FT-T19-E02-03,Pendiente OEM,JIN XIN MET
+T19,Ore sorting,T19-E02,Trituración y cribado,T19-E02-04,transportador,FT-T19-E02-04,Pendiente OEM,JIN XIN MET
+T19,Ore sorting,T19-E02,Trituración y cribado,T19-E02-05,detector de metales,FT-T19-E02-05,Pendiente OEM,JIN XIN MET
+T19,Ore sorting,T19-E03,Clasificación por sensores,T19-E03-01,Clasificador óptico o XRT,FT-T19-E03-01,Pendiente OEM,SOR
+T19,Ore sorting,T19-E03,Clasificación por sensores,T19-E03-02,alimentador,FT-T19-E03-02,Pendiente OEM,SOR
+T19,Ore sorting,T19-E03,Clasificación por sensores,T19-E03-03,cinta,FT-T19-E03-03,Pendiente OEM,SOR
+T19,Ore sorting,T19-E03,Clasificación por sensores,T19-E03-04,expulsión,FT-T19-E03-04,Pendiente OEM,SOR
+T19,Ore sorting,T19-E03,Clasificación por sensores,T19-E03-05,control,FT-T19-E03-05,Pendiente OEM,SOR
+T19,Ore sorting,T19-E04,Servicios transversales,T19-E04-01,Subestación,FT-T19-E04-01,Pendiente OEM,ISO IFC
+T19,Ore sorting,T19-E04,Servicios transversales,T19-E04-02,MCC,FT-T19-E04-02,Pendiente OEM,ISO IFC
+T19,Ore sorting,T19-E04,Servicios transversales,T19-E04-03,PLC/SCADA,FT-T19-E04-03,Pendiente OEM,ISO IFC
+T19,Ore sorting,T19-E04,Servicios transversales,T19-E04-04,laboratorio,FT-T19-E04-04,Pendiente OEM,ISO IFC
+T19,Ore sorting,T19-E04,Servicios transversales,T19-E04-05,taller,FT-T19-E04-05,Pendiente OEM,ISO IFC
+T19,Ore sorting,T19-E04,Servicios transversales,T19-E04-06,sistemas de emergencia,FT-T19-E04-06,Pendiente OEM,ISO IFC
+T20,Molienda convencional,T20-E01,Recepción y alimentación,T20-E01-01,Patio ROM,FT-T20-E01-01,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E01,Recepción y alimentación,T20-E01-02,tolva,FT-T20-E01-02,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E01,Recepción y alimentación,T20-E01-03,alimentador,FT-T20-E01-03,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E01,Recepción y alimentación,T20-E01-04,báscula,FT-T20-E01-04,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E02,Trituración y cribado,T20-E02-01,Trituradora primaria,FT-T20-E02-01,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E02,Trituración y cribado,T20-E02-02,trituradora secundaria,FT-T20-E02-02,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E02,Trituración y cribado,T20-E02-03,criba,FT-T20-E02-03,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E02,Trituración y cribado,T20-E02-04,transportador,FT-T20-E02-04,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E02,Trituración y cribado,T20-E02-05,detector de metales,FT-T20-E02-05,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E03,Molienda y clasificación,T20-E03-01,Molino,FT-T20-E03-01,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E03,Molienda y clasificación,T20-E03-02,hidrociclones,FT-T20-E03-02,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E03,Molienda y clasificación,T20-E03-03,bomba de pulpa,FT-T20-E03-03,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E03,Molienda y clasificación,T20-E03-04,sumidero,FT-T20-E03-04,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E03,Molienda y clasificación,T20-E03-05,instrumentación de densidad,FT-T20-E03-05,Pendiente OEM,JIN XIN MET
+T20,Molienda convencional,T20-E04,Servicios transversales,T20-E04-01,Subestación,FT-T20-E04-01,Pendiente OEM,ISO IFC
+T20,Molienda convencional,T20-E04,Servicios transversales,T20-E04-02,MCC,FT-T20-E04-02,Pendiente OEM,ISO IFC
+T20,Molienda convencional,T20-E04,Servicios transversales,T20-E04-03,PLC/SCADA,FT-T20-E04-03,Pendiente OEM,ISO IFC
+T20,Molienda convencional,T20-E04,Servicios transversales,T20-E04-04,laboratorio,FT-T20-E04-04,Pendiente OEM,ISO IFC
+T20,Molienda convencional,T20-E04,Servicios transversales,T20-E04-05,taller,FT-T20-E04-05,Pendiente OEM,ISO IFC
+T20,Molienda convencional,T20-E04,Servicios transversales,T20-E04-06,sistemas de emergencia,FT-T20-E04-06,Pendiente OEM,ISO IFC
+T21,Falcon,T21-E01,Recepción y alimentación,T21-E01-01,Patio ROM,FT-T21-E01-01,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E01,Recepción y alimentación,T21-E01-02,tolva,FT-T21-E01-02,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E01,Recepción y alimentación,T21-E01-03,alimentador,FT-T21-E01-03,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E01,Recepción y alimentación,T21-E01-04,báscula,FT-T21-E01-04,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E02,Molienda y clasificación,T21-E02-01,Molino,FT-T21-E02-01,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E02,Molienda y clasificación,T21-E02-02,hidrociclones,FT-T21-E02-02,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E02,Molienda y clasificación,T21-E02-03,bomba de pulpa,FT-T21-E02-03,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E02,Molienda y clasificación,T21-E02-04,sumidero,FT-T21-E02-04,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E02,Molienda y clasificación,T21-E02-05,instrumentación de densidad,FT-T21-E02-05,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E03,Concentración Falcon,T21-E03-01,Concentrador Falcon,FT-T21-E03-01,Pendiente OEM,FAL VID ACA
+T21,Falcon,T21-E03,Concentración Falcon,T21-E03-02,variador,FT-T21-E03-02,Pendiente OEM,FAL VID ACA
+T21,Falcon,T21-E03,Concentración Falcon,T21-E03-03,criba,FT-T21-E03-03,Pendiente OEM,FAL VID ACA
+T21,Falcon,T21-E03,Concentración Falcon,T21-E03-04,colector,FT-T21-E03-04,Pendiente OEM,FAL VID ACA
+T21,Falcon,T21-E04,"Espesamiento, filtrado y despacho de concentrado",T21-E04-01,Espesador,FT-T21-E04-01,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E04,"Espesamiento, filtrado y despacho de concentrado",T21-E04-02,filtro prensa,FT-T21-E04-02,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E04,"Espesamiento, filtrado y despacho de concentrado",T21-E04-03,tanque,FT-T21-E04-03,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E04,"Espesamiento, filtrado y despacho de concentrado",T21-E04-04,báscula,FT-T21-E04-04,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E04,"Espesamiento, filtrado y despacho de concentrado",T21-E04-05,almacén,FT-T21-E04-05,Pendiente OEM,JIN XIN MET
+T21,Falcon,T21-E05,Relaves y agua,T21-E05-01,Espesador,FT-T21-E05-01,Pendiente OEM,GISTM IFC
+T21,Falcon,T21-E05,Relaves y agua,T21-E05-02,filtro,FT-T21-E05-02,Pendiente OEM,GISTM IFC
+T21,Falcon,T21-E05,Relaves y agua,T21-E05-03,bombas,FT-T21-E05-03,Pendiente OEM,GISTM IFC
+T21,Falcon,T21-E05,Relaves y agua,T21-E05-04,tanque de agua recuperada,FT-T21-E05-04,Pendiente OEM,GISTM IFC
+T21,Falcon,T21-E05,Relaves y agua,T21-E05-05,instalación de relaves,FT-T21-E05-05,Pendiente OEM,GISTM IFC
+T21,Falcon,T21-E06,Servicios transversales,T21-E06-01,Subestación,FT-T21-E06-01,Pendiente OEM,ISO IFC
+T21,Falcon,T21-E06,Servicios transversales,T21-E06-02,MCC,FT-T21-E06-02,Pendiente OEM,ISO IFC
+T21,Falcon,T21-E06,Servicios transversales,T21-E06-03,PLC/SCADA,FT-T21-E06-03,Pendiente OEM,ISO IFC
+T21,Falcon,T21-E06,Servicios transversales,T21-E06-04,laboratorio,FT-T21-E06-04,Pendiente OEM,ISO IFC
+T21,Falcon,T21-E06,Servicios transversales,T21-E06-05,taller,FT-T21-E06-05,Pendiente OEM,ISO IFC
+T21,Falcon,T21-E06,Servicios transversales,T21-E06-06,sistemas de emergencia,FT-T21-E06-06,Pendiente OEM,ISO IFC
+T22,Lixiviación en patio,T22-E01,Recepción y alimentación,T22-E01-01,Patio ROM,FT-T22-E01-01,Pendiente OEM,JIN XIN MET
+T22,Lixiviación en patio,T22-E01,Recepción y alimentación,T22-E01-02,tolva,FT-T22-E01-02,Pendiente OEM,JIN XIN MET
+T22,Lixiviación en patio,T22-E01,Recepción y alimentación,T22-E01-03,alimentador,FT-T22-E01-03,Pendiente OEM,JIN XIN MET
+T22,Lixiviación en patio,T22-E01,Recepción y alimentación,T22-E01-04,báscula,FT-T22-E01-04,Pendiente OEM,JIN XIN MET
+T22,Lixiviación en patio,T22-E02,Trituración y cribado,T22-E02-01,Trituradora primaria,FT-T22-E02-01,Pendiente OEM,JIN XIN MET
+T22,Lixiviación en patio,T22-E02,Trituración y cribado,T22-E02-02,trituradora secundaria,FT-T22-E02-02,Pendiente OEM,JIN XIN MET
+T22,Lixiviación en patio,T22-E02,Trituración y cribado,T22-E02-03,criba,FT-T22-E02-03,Pendiente OEM,JIN XIN MET
+T22,Lixiviación en patio,T22-E02,Trituración y cribado,T22-E02-04,transportador,FT-T22-E02-04,Pendiente OEM,JIN XIN MET
+T22,Lixiviación en patio,T22-E02,Trituración y cribado,T22-E02-05,detector de metales,FT-T22-E02-05,Pendiente OEM,JIN XIN MET
+T22,Lixiviación en patio,T22-E03,Lixiviación moderna en patio,T22-E03-01,Patio impermeabilizado,FT-T22-E03-01,Pendiente OEM,XIN ICMI
+T22,Lixiviación en patio,T22-E03,Lixiviación moderna en patio,T22-E03-02,drenaje,FT-T22-E03-02,Pendiente OEM,XIN ICMI
+T22,Lixiviación en patio,T22-E03,Lixiviación moderna en patio,T22-E03-03,colectores,FT-T22-E03-03,Pendiente OEM,XIN ICMI
+T22,Lixiviación en patio,T22-E03,Lixiviación moderna en patio,T22-E03-04,bombas,FT-T22-E03-04,Pendiente OEM,XIN ICMI
+T22,Lixiviación en patio,T22-E04,Gestión de soluciones,T22-E04-01,Pozas,FT-T22-E04-01,Pendiente OEM,ICMI IFC
+T22,Lixiviación en patio,T22-E04,Gestión de soluciones,T22-E04-02,bombas,FT-T22-E04-02,Pendiente OEM,ICMI IFC
+T22,Lixiviación en patio,T22-E04,Gestión de soluciones,T22-E04-03,tuberías,FT-T22-E04-03,Pendiente OEM,ICMI IFC
+T22,Lixiviación en patio,T22-E04,Gestión de soluciones,T22-E04-04,detección de fugas,FT-T22-E04-04,Pendiente OEM,ICMI IFC
+T22,Lixiviación en patio,T22-E04,Gestión de soluciones,T22-E04-05,instrumentación,FT-T22-E04-05,Pendiente OEM,ICMI IFC
+T22,Lixiviación en patio,T22-E05,Relaves y agua,T22-E05-01,Espesador,FT-T22-E05-01,Pendiente OEM,GISTM IFC
+T22,Lixiviación en patio,T22-E05,Relaves y agua,T22-E05-02,filtro,FT-T22-E05-02,Pendiente OEM,GISTM IFC
+T22,Lixiviación en patio,T22-E05,Relaves y agua,T22-E05-03,bombas,FT-T22-E05-03,Pendiente OEM,GISTM IFC
+T22,Lixiviación en patio,T22-E05,Relaves y agua,T22-E05-04,tanque de agua recuperada,FT-T22-E05-04,Pendiente OEM,GISTM IFC
+T22,Lixiviación en patio,T22-E05,Relaves y agua,T22-E05-05,instalación de relaves,FT-T22-E05-05,Pendiente OEM,GISTM IFC
+T22,Lixiviación en patio,T22-E06,Servicios transversales,T22-E06-01,Subestación,FT-T22-E06-01,Pendiente OEM,ISO IFC
+T22,Lixiviación en patio,T22-E06,Servicios transversales,T22-E06-02,MCC,FT-T22-E06-02,Pendiente OEM,ISO IFC
+T22,Lixiviación en patio,T22-E06,Servicios transversales,T22-E06-03,PLC/SCADA,FT-T22-E06-03,Pendiente OEM,ISO IFC
+T22,Lixiviación en patio,T22-E06,Servicios transversales,T22-E06-04,laboratorio,FT-T22-E06-04,Pendiente OEM,ISO IFC
+T22,Lixiviación en patio,T22-E06,Servicios transversales,T22-E06-05,taller,FT-T22-E06-05,Pendiente OEM,ISO IFC
+T22,Lixiviación en patio,T22-E06,Servicios transversales,T22-E06-06,sistemas de emergencia,FT-T22-E06-06,Pendiente OEM,ISO IFC
+T23,BIOX,T23-E01,Biooxidación,T23-E01-01,Biorreactores,FT-T23-E01-01,Pendiente OEM,BIO REF
+T23,BIOX,T23-E01,Biooxidación,T23-E01-02,agitadores,FT-T23-E01-02,Pendiente OEM,BIO REF
+T23,BIOX,T23-E01,Biooxidación,T23-E01-03,aireación,FT-T23-E01-03,Pendiente OEM,BIO REF
+T23,BIOX,T23-E01,Biooxidación,T23-E01-04,intercambiadores,FT-T23-E01-04,Pendiente OEM,BIO REF
+T23,BIOX,T23-E01,Biooxidación,T23-E01-05,control,FT-T23-E01-05,Pendiente OEM,BIO REF
+T23,BIOX,T23-E02,Acondicionamiento de residuos de oxidación,T23-E02-01,Reactores,FT-T23-E02-01,Pendiente OEM,JIN XIN MET
+T23,BIOX,T23-E02,Acondicionamiento de residuos de oxidación,T23-E02-02,separación sólido-líquido,FT-T23-E02-02,Pendiente OEM,JIN XIN MET
+T23,BIOX,T23-E02,Acondicionamiento de residuos de oxidación,T23-E02-03,contención,FT-T23-E02-03,Pendiente OEM,JIN XIN MET
+T23,BIOX,T23-E02,Acondicionamiento de residuos de oxidación,T23-E02-04,monitoreo,FT-T23-E02-04,Pendiente OEM,JIN XIN MET
+T23,BIOX,T23-E03,Relaves y agua,T23-E03-01,Espesador,FT-T23-E03-01,Pendiente OEM,GISTM IFC
+T23,BIOX,T23-E03,Relaves y agua,T23-E03-02,filtro,FT-T23-E03-02,Pendiente OEM,GISTM IFC
+T23,BIOX,T23-E03,Relaves y agua,T23-E03-03,bombas,FT-T23-E03-03,Pendiente OEM,GISTM IFC
+T23,BIOX,T23-E03,Relaves y agua,T23-E03-04,tanque de agua recuperada,FT-T23-E03-04,Pendiente OEM,GISTM IFC
+T23,BIOX,T23-E03,Relaves y agua,T23-E03-05,instalación de relaves,FT-T23-E03-05,Pendiente OEM,GISTM IFC
+T23,BIOX,T23-E04,Servicios transversales,T23-E04-01,Subestación,FT-T23-E04-01,Pendiente OEM,ISO IFC
+T23,BIOX,T23-E04,Servicios transversales,T23-E04-02,MCC,FT-T23-E04-02,Pendiente OEM,ISO IFC
+T23,BIOX,T23-E04,Servicios transversales,T23-E04-03,PLC/SCADA,FT-T23-E04-03,Pendiente OEM,ISO IFC
+T23,BIOX,T23-E04,Servicios transversales,T23-E04-04,laboratorio,FT-T23-E04-04,Pendiente OEM,ISO IFC
+T23,BIOX,T23-E04,Servicios transversales,T23-E04-05,taller,FT-T23-E04-05,Pendiente OEM,ISO IFC
+T23,BIOX,T23-E04,Servicios transversales,T23-E04-06,sistemas de emergencia,FT-T23-E04-06,Pendiente OEM,ISO IFC
+T24,POX,T24-E01,Oxidación a presión,T24-E01-01,Autoclave certificada,FT-T24-E01-01,Pendiente OEM,REF
+T24,POX,T24-E01,Oxidación a presión,T24-E01-02,sistemas auxiliares,FT-T24-E01-02,Pendiente OEM,REF
+T24,POX,T24-E01,Oxidación a presión,T24-E01-03,instrumentación,FT-T24-E01-03,Pendiente OEM,REF
+T24,POX,T24-E01,Oxidación a presión,T24-E01-04,tratamiento de gases,FT-T24-E01-04,Pendiente OEM,REF
+T24,POX,T24-E02,Acondicionamiento de residuos de oxidación,T24-E02-01,Reactores,FT-T24-E02-01,Pendiente OEM,JIN XIN MET
+T24,POX,T24-E02,Acondicionamiento de residuos de oxidación,T24-E02-02,separación sólido-líquido,FT-T24-E02-02,Pendiente OEM,JIN XIN MET
+T24,POX,T24-E02,Acondicionamiento de residuos de oxidación,T24-E02-03,contención,FT-T24-E02-03,Pendiente OEM,JIN XIN MET
+T24,POX,T24-E02,Acondicionamiento de residuos de oxidación,T24-E02-04,monitoreo,FT-T24-E02-04,Pendiente OEM,JIN XIN MET
+T24,POX,T24-E03,Relaves y agua,T24-E03-01,Espesador,FT-T24-E03-01,Pendiente OEM,GISTM IFC
+T24,POX,T24-E03,Relaves y agua,T24-E03-02,filtro,FT-T24-E03-02,Pendiente OEM,GISTM IFC
+T24,POX,T24-E03,Relaves y agua,T24-E03-03,bombas,FT-T24-E03-03,Pendiente OEM,GISTM IFC
+T24,POX,T24-E03,Relaves y agua,T24-E03-04,tanque de agua recuperada,FT-T24-E03-04,Pendiente OEM,GISTM IFC
+T24,POX,T24-E03,Relaves y agua,T24-E03-05,instalación de relaves,FT-T24-E03-05,Pendiente OEM,GISTM IFC
+T24,POX,T24-E04,Servicios transversales,T24-E04-01,Subestación,FT-T24-E04-01,Pendiente OEM,ISO IFC
+T24,POX,T24-E04,Servicios transversales,T24-E04-02,MCC,FT-T24-E04-02,Pendiente OEM,ISO IFC
+T24,POX,T24-E04,Servicios transversales,T24-E04-03,PLC/SCADA,FT-T24-E04-03,Pendiente OEM,ISO IFC
+T24,POX,T24-E04,Servicios transversales,T24-E04-04,laboratorio,FT-T24-E04-04,Pendiente OEM,ISO IFC
+T24,POX,T24-E04,Servicios transversales,T24-E04-05,taller,FT-T24-E04-05,Pendiente OEM,ISO IFC
+T24,POX,T24-E04,Servicios transversales,T24-E04-06,sistemas de emergencia,FT-T24-E04-06,Pendiente OEM,ISO IFC
+T25,Albion,T25-E01,Molienda ultrafina,T25-E01-01,Molino agitado,FT-T25-E01-01,Pendiente OEM,ALB
+T25,Albion,T25-E01,Molienda ultrafina,T25-E01-02,clasificación,FT-T25-E01-02,Pendiente OEM,ALB
+T25,Albion,T25-E01,Molienda ultrafina,T25-E01-03,bombas,FT-T25-E01-03,Pendiente OEM,ALB
+T25,Albion,T25-E01,Molienda ultrafina,T25-E01-04,enfriamiento,FT-T25-E01-04,Pendiente OEM,ALB
+T25,Albion,T25-E02,Oxidación atmosférica Albion,T25-E02-01,Reactores propietarios,FT-T25-E02-01,Pendiente OEM,ALB
+T25,Albion,T25-E02,Oxidación atmosférica Albion,T25-E02-02,agitación,FT-T25-E02-02,Pendiente OEM,ALB
+T25,Albion,T25-E02,Oxidación atmosférica Albion,T25-E02-03,instrumentación,FT-T25-E02-03,Pendiente OEM,ALB
+T25,Albion,T25-E02,Oxidación atmosférica Albion,T25-E02-04,servicios,FT-T25-E02-04,Pendiente OEM,ALB
+T25,Albion,T25-E03,Acondicionamiento de residuos de oxidación,T25-E03-01,Reactores,FT-T25-E03-01,Pendiente OEM,JIN XIN MET
+T25,Albion,T25-E03,Acondicionamiento de residuos de oxidación,T25-E03-02,separación sólido-líquido,FT-T25-E03-02,Pendiente OEM,JIN XIN MET
+T25,Albion,T25-E03,Acondicionamiento de residuos de oxidación,T25-E03-03,contención,FT-T25-E03-03,Pendiente OEM,JIN XIN MET
+T25,Albion,T25-E03,Acondicionamiento de residuos de oxidación,T25-E03-04,monitoreo,FT-T25-E03-04,Pendiente OEM,JIN XIN MET
+T25,Albion,T25-E04,Relaves y agua,T25-E04-01,Espesador,FT-T25-E04-01,Pendiente OEM,GISTM IFC
+T25,Albion,T25-E04,Relaves y agua,T25-E04-02,filtro,FT-T25-E04-02,Pendiente OEM,GISTM IFC
+T25,Albion,T25-E04,Relaves y agua,T25-E04-03,bombas,FT-T25-E04-03,Pendiente OEM,GISTM IFC
+T25,Albion,T25-E04,Relaves y agua,T25-E04-04,tanque de agua recuperada,FT-T25-E04-04,Pendiente OEM,GISTM IFC
+T25,Albion,T25-E04,Relaves y agua,T25-E04-05,instalación de relaves,FT-T25-E04-05,Pendiente OEM,GISTM IFC
+T25,Albion,T25-E05,Servicios transversales,T25-E05-01,Subestación,FT-T25-E05-01,Pendiente OEM,ISO IFC
+T25,Albion,T25-E05,Servicios transversales,T25-E05-02,MCC,FT-T25-E05-02,Pendiente OEM,ISO IFC
+T25,Albion,T25-E05,Servicios transversales,T25-E05-03,PLC/SCADA,FT-T25-E05-03,Pendiente OEM,ISO IFC
+T25,Albion,T25-E05,Servicios transversales,T25-E05-04,laboratorio,FT-T25-E05-04,Pendiente OEM,ISO IFC
+T25,Albion,T25-E05,Servicios transversales,T25-E05-05,taller,FT-T25-E05-05,Pendiente OEM,ISO IFC
+T25,Albion,T25-E05,Servicios transversales,T25-E05-06,sistemas de emergencia,FT-T25-E05-06,Pendiente OEM,ISO IFC
+T26,Tostación,T26-E01,Tostación industrial,T26-E01-01,Reactor térmico,FT-T26-E01-01,Pendiente OEM,REF MET
+T26,Tostación,T26-E01,Tostación industrial,T26-E01-02,recuperación de calor,FT-T26-E01-02,Pendiente OEM,REF MET
+T26,Tostación,T26-E01,Tostación industrial,T26-E01-03,tratamiento de gases,FT-T26-E01-03,Pendiente OEM,REF MET
+T26,Tostación,T26-E01,Tostación industrial,T26-E01-04,monitoreo,FT-T26-E01-04,Pendiente OEM,REF MET
+T26,Tostación,T26-E02,Acondicionamiento de residuos de oxidación,T26-E02-01,Reactores,FT-T26-E02-01,Pendiente OEM,JIN XIN MET
+T26,Tostación,T26-E02,Acondicionamiento de residuos de oxidación,T26-E02-02,separación sólido-líquido,FT-T26-E02-02,Pendiente OEM,JIN XIN MET
+T26,Tostación,T26-E02,Acondicionamiento de residuos de oxidación,T26-E02-03,contención,FT-T26-E02-03,Pendiente OEM,JIN XIN MET
+T26,Tostación,T26-E02,Acondicionamiento de residuos de oxidación,T26-E02-04,monitoreo,FT-T26-E02-04,Pendiente OEM,JIN XIN MET
+T26,Tostación,T26-E03,Relaves y agua,T26-E03-01,Espesador,FT-T26-E03-01,Pendiente OEM,GISTM IFC
+T26,Tostación,T26-E03,Relaves y agua,T26-E03-02,filtro,FT-T26-E03-02,Pendiente OEM,GISTM IFC
+T26,Tostación,T26-E03,Relaves y agua,T26-E03-03,bombas,FT-T26-E03-03,Pendiente OEM,GISTM IFC
+T26,Tostación,T26-E03,Relaves y agua,T26-E03-04,tanque de agua recuperada,FT-T26-E03-04,Pendiente OEM,GISTM IFC
+T26,Tostación,T26-E03,Relaves y agua,T26-E03-05,instalación de relaves,FT-T26-E03-05,Pendiente OEM,GISTM IFC
+T26,Tostación,T26-E04,Servicios transversales,T26-E04-01,Subestación,FT-T26-E04-01,Pendiente OEM,ISO IFC
+T26,Tostación,T26-E04,Servicios transversales,T26-E04-02,MCC,FT-T26-E04-02,Pendiente OEM,ISO IFC
+T26,Tostación,T26-E04,Servicios transversales,T26-E04-03,PLC/SCADA,FT-T26-E04-03,Pendiente OEM,ISO IFC
+T26,Tostación,T26-E04,Servicios transversales,T26-E04-04,laboratorio,FT-T26-E04-04,Pendiente OEM,ISO IFC
+T26,Tostación,T26-E04,Servicios transversales,T26-E04-05,taller,FT-T26-E04-05,Pendiente OEM,ISO IFC
+T26,Tostación,T26-E04,Servicios transversales,T26-E04-06,sistemas de emergencia,FT-T26-E04-06,Pendiente OEM,ISO IFC
+T27,PRE + CIL sin espesador de cabeza,T27-E01,Recepción y alimentación,T27-E01-01,Patio ROM,FT-T27-E01-01,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E01,Recepción y alimentación,T27-E01-02,tolva,FT-T27-E01-02,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E01,Recepción y alimentación,T27-E01-03,alimentador,FT-T27-E01-03,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E01,Recepción y alimentación,T27-E01-04,báscula,FT-T27-E01-04,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E02,Trituración y cribado,T27-E02-01,Trituradora primaria,FT-T27-E02-01,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E02,Trituración y cribado,T27-E02-02,trituradora secundaria,FT-T27-E02-02,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E02,Trituración y cribado,T27-E02-03,criba,FT-T27-E02-03,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E02,Trituración y cribado,T27-E02-04,transportador,FT-T27-E02-04,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E02,Trituración y cribado,T27-E02-05,detector de metales,FT-T27-E02-05,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E03,Molienda y clasificación,T27-E03-01,Molino,FT-T27-E03-01,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E03,Molienda y clasificación,T27-E03-02,hidrociclones,FT-T27-E03-02,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E03,Molienda y clasificación,T27-E03-03,bomba de pulpa,FT-T27-E03-03,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E03,Molienda y clasificación,T27-E03-04,sumidero,FT-T27-E03-04,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E03,Molienda y clasificación,T27-E03-05,instrumentación de densidad,FT-T27-E03-05,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E04,Prelixiviación conceptual,T27-E04-01,Reactores de acondicionamiento,FT-T27-E04-01,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E04,Prelixiviación conceptual,T27-E04-02,instrumentación,FT-T27-E04-02,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E04,Prelixiviación conceptual,T27-E04-03,contención,FT-T27-E04-03,Pendiente OEM,JIN XIN MET
+T27,PRE + CIL sin espesador de cabeza,T27-E05,Lixiviación y adsorción simultáneas,T27-E05-01,Reactores CIL,FT-T27-E05-01,Pendiente OEM,MET XIN ICMI
+T27,PRE + CIL sin espesador de cabeza,T27-E05,Lixiviación y adsorción simultáneas,T27-E05-02,agitadores,FT-T27-E05-02,Pendiente OEM,MET XIN ICMI
+T27,PRE + CIL sin espesador de cabeza,T27-E05,Lixiviación y adsorción simultáneas,T27-E05-03,cribas interetapa,FT-T27-E05-03,Pendiente OEM,MET XIN ICMI
+T27,PRE + CIL sin espesador de cabeza,T27-E05,Lixiviación y adsorción simultáneas,T27-E05-04,bombas,FT-T27-E05-04,Pendiente OEM,MET XIN ICMI
+T27,PRE + CIL sin espesador de cabeza,T27-E05,Lixiviación y adsorción simultáneas,T27-E05-05,instrumentación,FT-T27-E05-05,Pendiente OEM,MET XIN ICMI
+T27,PRE + CIL sin espesador de cabeza,T27-E06,Relaves y agua,T27-E06-01,Espesador,FT-T27-E06-01,Pendiente OEM,GISTM IFC
+T27,PRE + CIL sin espesador de cabeza,T27-E06,Relaves y agua,T27-E06-02,filtro,FT-T27-E06-02,Pendiente OEM,GISTM IFC
+T27,PRE + CIL sin espesador de cabeza,T27-E06,Relaves y agua,T27-E06-03,bombas,FT-T27-E06-03,Pendiente OEM,GISTM IFC
+T27,PRE + CIL sin espesador de cabeza,T27-E06,Relaves y agua,T27-E06-04,tanque de agua recuperada,FT-T27-E06-04,Pendiente OEM,GISTM IFC
+T27,PRE + CIL sin espesador de cabeza,T27-E06,Relaves y agua,T27-E06-05,instalación de relaves,FT-T27-E06-05,Pendiente OEM,GISTM IFC
+T27,PRE + CIL sin espesador de cabeza,T27-E07,Servicios transversales,T27-E07-01,Subestación,FT-T27-E07-01,Pendiente OEM,ISO IFC
+T27,PRE + CIL sin espesador de cabeza,T27-E07,Servicios transversales,T27-E07-02,MCC,FT-T27-E07-02,Pendiente OEM,ISO IFC
+T27,PRE + CIL sin espesador de cabeza,T27-E07,Servicios transversales,T27-E07-03,PLC/SCADA,FT-T27-E07-03,Pendiente OEM,ISO IFC
+T27,PRE + CIL sin espesador de cabeza,T27-E07,Servicios transversales,T27-E07-04,laboratorio,FT-T27-E07-04,Pendiente OEM,ISO IFC
+T27,PRE + CIL sin espesador de cabeza,T27-E07,Servicios transversales,T27-E07-05,taller,FT-T27-E07-05,Pendiente OEM,ISO IFC
+T27,PRE + CIL sin espesador de cabeza,T27-E07,Servicios transversales,T27-E07-06,sistemas de emergencia,FT-T27-E07-06,Pendiente OEM,ISO IFC
+T28,Recuperación final AARL,T28-E01,Elución AARL,T28-E01-01,Módulo de elución AARL,FT-T28-E01-01,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E01,Elución AARL,T28-E01-02,columnas,FT-T28-E01-02,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E01,Elución AARL,T28-E01-03,intercambiador,FT-T28-E01-03,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E01,Elución AARL,T28-E01-04,instrumentación,FT-T28-E01-04,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E02,Electroobtención,T28-E02-01,Celdas,FT-T28-E02-01,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E02,Electroobtención,T28-E02-02,rectificador,FT-T28-E02-02,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E02,Electroobtención,T28-E02-03,tanque,FT-T28-E02-03,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E02,Electroobtención,T28-E02-04,ventilación,FT-T28-E02-04,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E02,Electroobtención,T28-E02-05,filtros,FT-T28-E02-05,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E03,Regeneración de carbón,T28-E03-01,Horno de regeneración,FT-T28-E03-01,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E03,Regeneración de carbón,T28-E03-02,enfriador,FT-T28-E03-02,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E03,Regeneración de carbón,T28-E03-03,criba,FT-T28-E03-03,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E03,Regeneración de carbón,T28-E03-04,transportador,FT-T28-E03-04,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E04,Fundición y despacho,T28-E04-01,Horno,FT-T28-E04-01,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E04,Fundición y despacho,T28-E04-02,extracción localizada,FT-T28-E04-02,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E04,Fundición y despacho,T28-E04-03,moldes,FT-T28-E04-03,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E04,Fundición y despacho,T28-E04-04,báscula,FT-T28-E04-04,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E04,Fundición y despacho,T28-E04-05,bóveda,FT-T28-E04-05,Pendiente OEM,ADR
+T28,Recuperación final AARL,T28-E05,Servicios transversales,T28-E05-01,Subestación,FT-T28-E05-01,Pendiente OEM,ISO IFC
+T28,Recuperación final AARL,T28-E05,Servicios transversales,T28-E05-02,MCC,FT-T28-E05-02,Pendiente OEM,ISO IFC
+T28,Recuperación final AARL,T28-E05,Servicios transversales,T28-E05-03,PLC/SCADA,FT-T28-E05-03,Pendiente OEM,ISO IFC
+T28,Recuperación final AARL,T28-E05,Servicios transversales,T28-E05-04,laboratorio,FT-T28-E05-04,Pendiente OEM,ISO IFC
+T28,Recuperación final AARL,T28-E05,Servicios transversales,T28-E05-05,taller,FT-T28-E05-05,Pendiente OEM,ISO IFC
+T28,Recuperación final AARL,T28-E05,Servicios transversales,T28-E05-06,sistemas de emergencia,FT-T28-E05-06,Pendiente OEM,ISO IFC

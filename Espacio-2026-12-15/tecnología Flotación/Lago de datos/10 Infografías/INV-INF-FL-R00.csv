@@ -1,0 +1,80 @@
+﻿tecnologia,etapa,codigo,titulo,tipo,TAG,estado
+FL/T08,FL-E01,INF-FL-E01-01,Layout funcional: Recepción y alimentación,etapa,,Imagen individual no verificada
+FL/T08,FL-E01,INF-FL-E01-02,Diagrama de interfaces: Recepción y alimentación,etapa,,Imagen individual no verificada
+FL/T08,FL-E01,INF-FL-E01-03,Inventario y ubicación de activos: Recepción y alimentación,etapa,,Imagen individual no verificada
+FL/T08,FL-E01,INF-FL-E01-04,Control y seguridad: Recepción y alimentación,etapa,,Imagen individual no verificada
+FL/T08,FL-E01,INF-FL-E01-05,Balance y puntos de muestreo: Recepción y alimentación,etapa,,Imagen individual no verificada
+FL/T08,FL-E01,INF-A-FL-E01-01,Infografía técnica de Patio ROM,activo,FL-E01-01,Imagen individual no verificada
+FL/T08,FL-E01,INF-A-FL-E01-02,Infografía técnica de tolva,activo,FL-E01-02,Imagen individual no verificada
+FL/T08,FL-E01,INF-A-FL-E01-03,Infografía técnica de alimentador,activo,FL-E01-03,Imagen individual no verificada
+FL/T08,FL-E01,INF-A-FL-E01-04,Infografía técnica de báscula,activo,FL-E01-04,Imagen individual no verificada
+FL/T08,FL-E02,INF-FL-E02-01,Layout funcional: Trituración y cribado,etapa,,Imagen individual no verificada
+FL/T08,FL-E02,INF-FL-E02-02,Diagrama de interfaces: Trituración y cribado,etapa,,Imagen individual no verificada
+FL/T08,FL-E02,INF-FL-E02-03,Inventario y ubicación de activos: Trituración y cribado,etapa,,Imagen individual no verificada
+FL/T08,FL-E02,INF-FL-E02-04,Control y seguridad: Trituración y cribado,etapa,,Imagen individual no verificada
+FL/T08,FL-E02,INF-FL-E02-05,Balance y puntos de muestreo: Trituración y cribado,etapa,,Imagen individual no verificada
+FL/T08,FL-E02,INF-A-FL-E02-01,Infografía técnica de Trituradora primaria,activo,FL-E02-01,Imagen individual no verificada
+FL/T08,FL-E02,INF-A-FL-E02-02,Infografía técnica de trituradora secundaria,activo,FL-E02-02,Imagen individual no verificada
+FL/T08,FL-E02,INF-A-FL-E02-03,Infografía técnica de criba,activo,FL-E02-03,Imagen individual no verificada
+FL/T08,FL-E02,INF-A-FL-E02-04,Infografía técnica de transportador,activo,FL-E02-04,Imagen individual no verificada
+FL/T08,FL-E02,INF-A-FL-E02-05,Infografía técnica de detector de metales,activo,FL-E02-05,Imagen individual no verificada
+FL/T08,FL-E03,INF-FL-E03-01,Layout funcional: Molienda y clasificación,etapa,,Imagen individual no verificada
+FL/T08,FL-E03,INF-FL-E03-02,Diagrama de interfaces: Molienda y clasificación,etapa,,Imagen individual no verificada
+FL/T08,FL-E03,INF-FL-E03-03,Inventario y ubicación de activos: Molienda y clasificación,etapa,,Imagen individual no verificada
+FL/T08,FL-E03,INF-FL-E03-04,Control y seguridad: Molienda y clasificación,etapa,,Imagen individual no verificada
+FL/T08,FL-E03,INF-FL-E03-05,Balance y puntos de muestreo: Molienda y clasificación,etapa,,Imagen individual no verificada
+FL/T08,FL-E03,INF-A-FL-E03-01,Infografía técnica de Molino,activo,FL-E03-01,Imagen individual no verificada
+FL/T08,FL-E03,INF-A-FL-E03-02,Infografía técnica de hidrociclones,activo,FL-E03-02,Imagen individual no verificada
+FL/T08,FL-E03,INF-A-FL-E03-03,Infografía técnica de bomba de pulpa,activo,FL-E03-03,Imagen individual no verificada
+FL/T08,FL-E03,INF-A-FL-E03-04,Infografía técnica de sumidero,activo,FL-E03-04,Imagen individual no verificada
+FL/T08,FL-E03,INF-A-FL-E03-05,Infografía técnica de instrumentación de densidad,activo,FL-E03-05,Imagen individual no verificada
+FL/T08,FL-E04,INF-FL-E04-01,Layout funcional: Acondicionamiento de pulpa,etapa,,Imagen individual no verificada
+FL/T08,FL-E04,INF-FL-E04-02,Diagrama de interfaces: Acondicionamiento de pulpa,etapa,,Imagen individual no verificada
+FL/T08,FL-E04,INF-FL-E04-03,Inventario y ubicación de activos: Acondicionamiento de pulpa,etapa,,Imagen individual no verificada
+FL/T08,FL-E04,INF-FL-E04-04,Control y seguridad: Acondicionamiento de pulpa,etapa,,Imagen individual no verificada
+FL/T08,FL-E04,INF-FL-E04-05,Balance y puntos de muestreo: Acondicionamiento de pulpa,etapa,,Imagen individual no verificada
+FL/T08,FL-E04,INF-A-FL-E04-01,Infografía técnica de Tanque agitado,activo,FL-E04-01,Imagen individual no verificada
+FL/T08,FL-E04,INF-A-FL-E04-02,Infografía técnica de bombas dosificadoras,activo,FL-E04-02,Imagen individual no verificada
+FL/T08,FL-E04,INF-A-FL-E04-03,Infografía técnica de instrumentos,activo,FL-E04-03,Imagen individual no verificada
+FL/T08,FL-E04,INF-A-FL-E04-04,Infografía técnica de contención,activo,FL-E04-04,Imagen individual no verificada
+FL/T08,FL-E05,INF-FL-E05-01,Layout funcional: Flotación rougher–scavenger–cleaner,etapa,,Imagen individual no verificada
+FL/T08,FL-E05,INF-FL-E05-02,Diagrama de interfaces: Flotación rougher–scavenger–cleaner,etapa,,Imagen individual no verificada
+FL/T08,FL-E05,INF-FL-E05-03,Inventario y ubicación de activos: Flotación rougher–scavenger–cleaner,etapa,,Imagen individual no verificada
+FL/T08,FL-E05,INF-FL-E05-04,Control y seguridad: Flotación rougher–scavenger–cleaner,etapa,,Imagen individual no verificada
+FL/T08,FL-E05,INF-FL-E05-05,Balance y puntos de muestreo: Flotación rougher–scavenger–cleaner,etapa,,Imagen individual no verificada
+FL/T08,FL-E05,INF-A-FL-E05-01,Infografía técnica de Celdas rougher,activo,FL-E05-01,Imagen individual no verificada
+FL/T08,FL-E05,INF-A-FL-E05-02,Infografía técnica de celdas scavenger,activo,FL-E05-02,Imagen individual no verificada
+FL/T08,FL-E05,INF-A-FL-E05-03,Infografía técnica de celdas cleaner,activo,FL-E05-03,Imagen individual no verificada
+FL/T08,FL-E05,INF-A-FL-E05-04,Infografía técnica de soplador,activo,FL-E05-04,Imagen individual no verificada
+FL/T08,FL-E05,INF-A-FL-E05-05,Infografía técnica de bombas,activo,FL-E05-05,Imagen individual no verificada
+FL/T08,FL-E06,INF-FL-E06-01,"Layout funcional: Espesamiento, filtrado y despacho de concentrado",etapa,,Imagen individual no verificada
+FL/T08,FL-E06,INF-FL-E06-02,"Diagrama de interfaces: Espesamiento, filtrado y despacho de concentrado",etapa,,Imagen individual no verificada
+FL/T08,FL-E06,INF-FL-E06-03,"Inventario y ubicación de activos: Espesamiento, filtrado y despacho de concentrado",etapa,,Imagen individual no verificada
+FL/T08,FL-E06,INF-FL-E06-04,"Control y seguridad: Espesamiento, filtrado y despacho de concentrado",etapa,,Imagen individual no verificada
+FL/T08,FL-E06,INF-FL-E06-05,"Balance y puntos de muestreo: Espesamiento, filtrado y despacho de concentrado",etapa,,Imagen individual no verificada
+FL/T08,FL-E06,INF-A-FL-E06-01,Infografía técnica de Espesador,activo,FL-E06-01,Imagen individual no verificada
+FL/T08,FL-E06,INF-A-FL-E06-02,Infografía técnica de filtro prensa,activo,FL-E06-02,Imagen individual no verificada
+FL/T08,FL-E06,INF-A-FL-E06-03,Infografía técnica de tanque,activo,FL-E06-03,Imagen individual no verificada
+FL/T08,FL-E06,INF-A-FL-E06-04,Infografía técnica de báscula,activo,FL-E06-04,Imagen individual no verificada
+FL/T08,FL-E06,INF-A-FL-E06-05,Infografía técnica de almacén,activo,FL-E06-05,Imagen individual no verificada
+FL/T08,FL-E07,INF-FL-E07-01,Layout funcional: Relaves y agua,etapa,,Imagen individual no verificada
+FL/T08,FL-E07,INF-FL-E07-02,Diagrama de interfaces: Relaves y agua,etapa,,Imagen individual no verificada
+FL/T08,FL-E07,INF-FL-E07-03,Inventario y ubicación de activos: Relaves y agua,etapa,,Imagen individual no verificada
+FL/T08,FL-E07,INF-FL-E07-04,Control y seguridad: Relaves y agua,etapa,,Imagen individual no verificada
+FL/T08,FL-E07,INF-FL-E07-05,Balance y puntos de muestreo: Relaves y agua,etapa,,Imagen individual no verificada
+FL/T08,FL-E07,INF-A-FL-E07-01,Infografía técnica de Espesador,activo,FL-E07-01,Imagen individual no verificada
+FL/T08,FL-E07,INF-A-FL-E07-02,Infografía técnica de filtro,activo,FL-E07-02,Imagen individual no verificada
+FL/T08,FL-E07,INF-A-FL-E07-03,Infografía técnica de bombas,activo,FL-E07-03,Imagen individual no verificada
+FL/T08,FL-E07,INF-A-FL-E07-04,Infografía técnica de tanque de agua recuperada,activo,FL-E07-04,Imagen individual no verificada
+FL/T08,FL-E07,INF-A-FL-E07-05,Infografía técnica de instalación de relaves,activo,FL-E07-05,Imagen individual no verificada
+FL/T08,FL-E08,INF-FL-E08-01,Layout funcional: Servicios transversales,etapa,,Imagen individual no verificada
+FL/T08,FL-E08,INF-FL-E08-02,Diagrama de interfaces: Servicios transversales,etapa,,Imagen individual no verificada
+FL/T08,FL-E08,INF-FL-E08-03,Inventario y ubicación de activos: Servicios transversales,etapa,,Imagen individual no verificada
+FL/T08,FL-E08,INF-FL-E08-04,Control y seguridad: Servicios transversales,etapa,,Imagen individual no verificada
+FL/T08,FL-E08,INF-FL-E08-05,Balance y puntos de muestreo: Servicios transversales,etapa,,Imagen individual no verificada
+FL/T08,FL-E08,INF-A-FL-E08-01,Infografía técnica de Subestación,activo,FL-E08-01,Imagen individual no verificada
+FL/T08,FL-E08,INF-A-FL-E08-02,Infografía técnica de MCC,activo,FL-E08-02,Imagen individual no verificada
+FL/T08,FL-E08,INF-A-FL-E08-03,Infografía técnica de PLC/SCADA,activo,FL-E08-03,Imagen individual no verificada
+FL/T08,FL-E08,INF-A-FL-E08-04,Infografía técnica de laboratorio,activo,FL-E08-04,Imagen individual no verificada
+FL/T08,FL-E08,INF-A-FL-E08-05,Infografía técnica de taller,activo,FL-E08-05,Imagen individual no verificada
+FL/T08,FL-E08,INF-A-FL-E08-06,Infografía técnica de sistemas de emergencia,activo,FL-E08-06,Imagen individual no verificada

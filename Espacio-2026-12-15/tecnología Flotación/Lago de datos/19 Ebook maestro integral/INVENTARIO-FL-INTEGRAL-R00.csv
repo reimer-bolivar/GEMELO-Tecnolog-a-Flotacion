@@ -1,0 +1,121 @@
+﻿N,Carpeta,Archivo,Tipo,Bytes,SHA-256,Estado
+1,Raíz,FLOTACION_R00.zip,ZIP,40824,976c16c3060c14d7084d2968ab147c40539f03f9de875a2c83197d0852bd4dfc,Inventariado
+2,Raíz,FL_ACT_R00.md,MD,3295,ead9769ececeeb161619b03b47ab2c34052635ef81da57e1707f01c76165bd3c,Inventariado
+3,Raíz,FL_BAL_R00.md,MD,9094,441f4a41ed8ba34a7831eafcb679313e2e7a3dd2cdf52aa806136ad296b555d3,Inventariado
+4,Raíz,FL_INF_R00.md,MD,6007,dc2eb2874c1da7fdcadeb79b3a5307c0071025680e9f1db65456c9d94ff82424,Inventariado
+5,Raíz,FL_LAB_R00.md,MD,5842,c06acf2129300080aace733b6c2f7da041dd03b5dd9c56331f6c6d331cb85ee8,Inventariado
+6,Raíz,FL_MASTER_001_R00.md,MD,92042,430fbcf0a7a1d01ffca6e6351c4fb4be87b27a34f7e65180734550c9d03b9312,Inventariado
+7,Raíz,FL_PL_R00.md,MD,10508,f242ab1fe5e83759764a44ae2c1311ed96586fdb1c18c97ae152b3965a4adef0,Inventariado
+8,Raíz,FL_TECNOLOGIA_R00.md,MD,3787,0a37e3d0121d31e4f7e9c4c43b7ca96cfe3f7de8825f2d65ae8317db2f89022d,Inventariado
+9,Raíz,INF-FL-ACT-MASTER-R00.png,Imagen,2390219,e8d3f8c60a7d987176baa7960338372d3bfc1e82a204fd0e398a9fee46233e01,Inventariado
+10,Raíz,INF-FL-BAL-LAB-MASTER-R00-V01-BORRADOR.png,Imagen,2432533,033ee3b7497c9b0034e3dcdf8093f0228ade667c5867ea305d5b8fd7ffa1cfd5,Inventariado
+11,Raíz,INF-FL-BAL-LAB-MASTER-R00-V02-BORRADOR.png,Imagen,2494051,8f454a192362b6c00431ef7a5d6c7098d6efc04026b88c2f78f2f6bcb0b7a6e8,Inventariado
+12,Raíz,INF-FL-BAL-LAB-MASTER-R00.png,Imagen,651719,db5f5a887f59431ee79652c1b32c4ec1d35f643883e75f3c6c8582c840cd43b6,Inventariado
+13,Raíz,INF-FL-MASTER-R00.png,Imagen,2580749,51ec089d5f5f2928d4788e1bdaaaae4d4da723820bd81499eae45bf78f1c150d,Inventariado
+14,Raíz,INF-FL-PL-MASTER-R00.png,Imagen,2747703,4fdc3260bca4e21a16597f02f6533bf51d595fd398880f24e2d7cd8d0ec068ee,Inventariado
+15,Raíz,INF-FL-TECNOLOGIA-R00.png,Imagen,2391700,cf73246cae7194f9ff3ef05ef04006ca87e5371dbf86b8191d17c22c735a2a66,Inventariado
+16,Raíz,ebook_FL-E01.md,MD,6008,d379adfd5e01c4b77a7fab23abd2701316f06b3b8ee247ec6f00d6753e01b7c1,Inventariado
+17,Raíz,ebook_FL-E02.md,MD,6358,bf1266cd32d28c332a9741353ad697326010d93de61c51858aa54cc084e2b743,Inventariado
+18,Raíz,ebook_FL-E03.md,MD,6668,9d16cf8b1fd7fd647629997f55cfbb2838df85c275b33c2cbd51edfe0d1d93aa,Inventariado
+19,Raíz,ebook_FL-E04.md,MD,6302,45fca694c38eddf0bd8c4da96a813488dae554c523c3c6cd854c14844ec337c9,Inventariado
+20,Raíz,ebook_FL-E05.md,MD,7506,f2ecadaa1cc3d3d08aa36e4eb6836ef9710838ac0b2d5dcc175260b7cb1d1e9d,Inventariado
+21,Raíz,ebook_FL-E06.md,MD,6632,1ff7b60a8f70a613e1b1923bff0dba6f370049d6b7460845cee4a40af4d20bef,Inventariado
+22,Raíz,ebook_FL-E07.md,MD,6918,244d71f461d0ccf1ff49a01a86368036b03bae62e4f26a27c2339dfa6fc99170,Inventariado
+23,Raíz,ebook_FL-E08.md,MD,6814,dd2ab3619a064c265912da0bb0f6ff2204a49a3a87a85a0468738b9d2bfa5110,Inventariado
+24,software ecosistema Marketplace,INF-ECO-FL-ACT-001_R00.png,Imagen,2048346,2d77c42c83fd963b23edee336519254be7a0eb3597ee90c8f50d5515ef816b2f,Inventariado
+25,software ecosistema Marketplace,INF-ECO-FL-BAL-001_R00.png,Imagen,2083637,ade4fc1c3eff0651dabf30bf877aed0dc5d857b141e69c1d4b4798d90ebcc0ea,Inventariado
+26,software ecosistema Marketplace,INF-ECO-FL-CAT-001_R00.png,Imagen,2208123,fa6c20a1181a1b57834e189aa0eb977c52a43e43be23054c5bff63780ac0b648,Inventariado
+27,software ecosistema Marketplace,INF-ECO-FL-CAT-E01-001_R00.png,Imagen,2150946,b636f8dbd5114fe048d0251d176a71d3cee8a2c9f9d826f4244c8adf69fb2e45,Inventariado
+28,software ecosistema Marketplace,INF-ECO-FL-CAT-E02-001_R00.png,Imagen,2148217,912bc1e6622bacffe2ed4e7e6ae69dcbdf53c580cc39bfe362458778c25bce58,Inventariado
+29,software ecosistema Marketplace,INF-ECO-FL-CAT-E03-001_R00.png,Imagen,2182344,b79dcaa4d9f0056537e295bdcc7c95e856e3df58d6fd692acdc5ab50c9d7bb53,Inventariado
+30,software ecosistema Marketplace,INF-ECO-FL-CAT-E04-001_R00.png,Imagen,2171499,8d2266e69c84c8c41165c1d418f4f02dced2e310c5fd38c49bf6795bbc624783,Inventariado
+31,software ecosistema Marketplace,INF-ECO-FL-CAT-E05-001_R00.png,Imagen,2227094,2a8fc8c3ab3bd185bc8f7ac8a854562dd2d11f9b80bf0cea1742eff22438d0e6,Inventariado
+32,software ecosistema Marketplace,INF-ECO-FL-CAT-E06-001_R00.png,Imagen,2188949,c9dd0f9fb72f1e9e6acc925c250ae400d729197a90e67acf98585071a8c4c910,Inventariado
+33,software ecosistema Marketplace,INF-ECO-FL-CAT-E07-001_R00.png,Imagen,2309831,e38c54d57760f5d652e8173bcefee83eeac695bf3f2d243d989a1799e9ea510a,Inventariado
+34,software ecosistema Marketplace,INF-ECO-FL-CAT-E08-001_R00.png,Imagen,2339530,45602c7bff941009adb3336dbec89a1f87761d24f722987fbbc00a7e53c9f6a3,Inventariado
+35,software ecosistema Marketplace,INF-ECO-FL-CIF-001_R00.png,Imagen,2141232,23afae8c0528fb8a039559443e372f9cc3c9f9f8b3df68dce4a73d765a0c8560,Inventariado
+36,software ecosistema Marketplace,INF-ECO-FL-EPI-001_R00.png,Imagen,2314898,f3c41bfbe505d45e940a3b26256d4030d4e55d5d97cae3277e55e0a9da7de0cf,Inventariado
+37,software ecosistema Marketplace,INF-ECO-FL-HOME-PLANTA-001_R00.png,Imagen,2135528,22b85632a42934449315f1403b12877b5d629d9378782db49bd8998ca8870b4b,Inventariado
+38,software ecosistema Marketplace,INF-ECO-FL-HOME-PROD-001_R00.png,Imagen,2229915,e5bc9ace2f830d585e0afee6681550211d8921fbab601f1e1c9d6807fb94e529,Inventariado
+39,software ecosistema Marketplace,INF-ECO-FL-HOME-PROV-001_R00.png,Imagen,2121112,12bf1b7f78f383b0ced9f38e0410c9d3704e7a83d666440193046290e6f67f0e,Inventariado
+40,software ecosistema Marketplace,INF-ECO-FL-HOME-TEC-001_R00.png,Imagen,2173205,191adfaefdc3d674da8f9b2e4821e19ed9969c50c95608c11981020997545bc7,Inventariado
+41,software ecosistema Marketplace,INF-ECO-FL-HOME-WMS-001_R00.png,Imagen,2202729,8941fb16e15aee7d155a787fdc99903f561775653a09415f2228055f3e2456d6,Inventariado
+42,software ecosistema Marketplace,INF-ECO-FL-INF-001_R00.png,Imagen,2072001,a1aaf61e5126d64e1965a40950eee7453f45c5016164414f0931cf92a9f1aa14,Inventariado
+43,software ecosistema Marketplace,INF-ECO-FL-LAB-001_R00.png,Imagen,2143457,00f2589d1fa7349a41cca3bf5ed80888156b4267f9ae961ce6eea09786fcb331,Inventariado
+44,software ecosistema Marketplace,INF-ECO-FL-MASTER-001_R00.png,Imagen,2454424,00e49eda8c3af09ad9bcd85d9273ffefba9205e53c417c48786eeea8977bf071,Inventariado
+45,software ecosistema Marketplace,INF-ECO-FL-PL-001_R00.png,Imagen,2084267,d1782a377271de5ce9c420e46fb578555190f2377099ec91a636085a788a9707,Inventariado
+46,software ecosistema Marketplace,INF-ECO-FL-USR-COM-001_R00.png,Imagen,2293714,105f703793ab8d0265044c43bae19948cded4a38f4a161a67541d9a5cc8eb78b,Inventariado
+47,software ecosistema Marketplace,INF-ECO-FL-USR-ING-001_R00.png,Imagen,2330868,277b16f872226a6ead7de2566b2da4d0cd217072b9813155174fb910cebb604a,Inventariado
+48,software ecosistema Marketplace,INF-ECO-FL-USR-PROV-001_R00.png,Imagen,2277221,98e979ff1ff88c923cdde351aff9ce85b098696af7b3a30704b37e88fb8b6a75,Inventariado
+49,software ecosistema Marketplace,INF-ECO-FL-USR-VIS-001_R00.png,Imagen,2280126,2a22d5b9914cdeab42c3799a8245a87c104aa009e092c38debf06b0585f865b1,Inventariado
+50,software ecosistema Marketplace,INF-ECO-FL-WMS-001_R00.png,Imagen,2255065,509c75f32987b90468751bf84dd0c46b910099f95c4137c23336c2d88c7605bd,Inventariado
+51,Lago de datos,INVENTARIO_IMAGENES.csv,CSV,1929,560b66fdce113b6d5fecd968e1e55452df22436821afbb6cd023e0df44b4c7ec,Inventariado
+52,Lago de datos/00 Gobernanza,GOB-FL-R00.md,MD,404,327376c88a7c2319657fb73c06d757e50c08518a4bc22856fb52b808b80317c3,Inventariado
+53,Lago de datos/01 Inventario e índice,IND-FL-R00.md,MD,748,9a290e736843baff53fdf498ccc304bcf599b24ede4c85fcce6ab33809d292a5,Inventariado
+54,Lago de datos/01 Inventario e índice,INV-FL-FUENTES-R00.csv,CSV,7936,b6212e926d157f4005faf8fee132e69c43855e82d144766c1e405b89a3494dcd,Inventariado
+55,Lago de datos/02 Fuentes documentales,FLOTACION_R00.zip,ZIP,40824,976c16c3060c14d7084d2968ab147c40539f03f9de875a2c83197d0852bd4dfc,Copia idéntica de Raíz/FLOTACION_R00.zip
+56,Lago de datos/03 URL y referencias,URL-FL-R00.csv,CSV,2339,4b65910b1d6b56160fef59e28b327aa40a20343c23f9c930eb980d517ba5d3cc,Inventariado
+57,Lago de datos/04 Imágenes,INF-ECO-FL-MASTER-001_R00.png,Imagen,2454424,00e49eda8c3af09ad9bcd85d9273ffefba9205e53c417c48786eeea8977bf071,Copia idéntica de software ecosistema Marketplace/INF-ECO-FL-MASTER-001_R00.png
+58,Lago de datos/04 Imágenes,INF-FL-ACT-MASTER-R00.png,Imagen,2390219,e8d3f8c60a7d987176baa7960338372d3bfc1e82a204fd0e398a9fee46233e01,Copia idéntica de Raíz/INF-FL-ACT-MASTER-R00.png
+59,Lago de datos/04 Imágenes,INF-FL-BAL-LAB-MASTER-R00.png,Imagen,651719,db5f5a887f59431ee79652c1b32c4ec1d35f643883e75f3c6c8582c840cd43b6,Copia idéntica de Raíz/INF-FL-BAL-LAB-MASTER-R00.png
+60,Lago de datos/04 Imágenes,INF-FL-MASTER-R00.png,Imagen,2580749,51ec089d5f5f2928d4788e1bdaaaae4d4da723820bd81499eae45bf78f1c150d,Copia idéntica de Raíz/INF-FL-MASTER-R00.png
+61,Lago de datos/04 Imágenes,INF-FL-TECNOLOGIA-R00.png,Imagen,2391700,cf73246cae7194f9ff3ef05ef04006ca87e5371dbf86b8191d17c22c735a2a66,Copia idéntica de Raíz/INF-FL-TECNOLOGIA-R00.png
+62,Lago de datos/05 Ebook y capítulos,EBOOK-FL-001-R00-fuentes-editables.zip,ZIP,10128802,2183138f9bb2cbda735a7c78c207b41f8c5a0bc6c8853ca56c08d05db50323ec,Inventariado
+63,Lago de datos/05 Ebook y capítulos,EBOOK-FL-001-R00.epub,EPUB,10147387,94ad9be447fbf10effd021aeb019573bbd5a020597df9cbde60c37c156aaea7e,Inventariado
+64,Lago de datos/05 Ebook y capítulos,EBOOK-FL-001-R00.md,MD,94438,fb30a1283413c7cb73df0a0576c8b770671937e7131c951e21e8dc8b9766bbc2,Inventariado
+65,Lago de datos/05 Ebook y capítulos,EBOOK-FL-MASTER-001-R00.md,MD,111954,585411ec92e8aac9390edf5da312c73d0eda3ae2823c57a59b9359f77390f26e,Inventariado
+66,Lago de datos/06 Registro del chat,CHAT-FL-R00.md,MD,446,133153597b2206b4305ebe03c95f2de85de7807ac492044ea02fc758b331dd6b,Inventariado
+67,Lago de datos/07 Validación,VAL-FL-R00.md,MD,459,3a1624d3d21f0d08a5ccfe7ebd72b4307d96dd40fb867e1f2e84674a41daea8e,Inventariado
+68,Lago de datos/08 Tesis doctoral,TESIS-FL-MASTER-001-R00.md,MD,139758,117cdf2f19fc5f8d47b0dad6bdc0770ed7bd3df7a5de6f5d4476c24df57cf553,Inventariado
+69,Lago de datos/09 Activos físicos,ACT-FL-MASTER-001-R00.md,MD,12822,8fc30c7d1f43ba626dbfbad1b1f66c0ded027db7e39d48ea81c9da6a942df5b9,Inventariado
+70,Lago de datos/10 Infografías,INF-FL-CATALOGO-VISUAL-R00.zip,ZIP,71722797,4965ac96f0e4ccf2915e659c218d997824a7b4be955d4135c2e8db440b3c6275,Inventariado
+71,Lago de datos/10 Infografías,INF-FL-MASTER-001-R00.md,MD,32580,913d5e9952e03cef39db3728b20193c4f1638f6d6317610fe415ffc09eda3521,Inventariado
+72,Lago de datos/10 Infografías,INV-INF-FL-R00.csv,CSV,9540,bd8d2de1a13b598734e11616653662d289928b18818be1f1873b36f778996a0b,Inventariado
+73,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-ACTIVOS-R00.webp,Imagen,346938,b55b81671c6c26335677c1314951174a3af29f4a24dcc7d9f3c24cee8384b28f,Inventariado
+74,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-BAL-LAB-R00.webp,Imagen,364792,2330b605cd4ea16a39c1da01ed354ee9e2adca169f2b2ab9864fc0eb7f650e03,Inventariado
+75,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-EBOOK-R00.webp,Imagen,331166,e3fe27a657df476a7716367d4be5e7e6b9594bb70379097b28c5b6436eb22b4c,Inventariado
+76,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-FT-R00.webp,Imagen,345116,ee8ee2223c586291c0998ff7217e1b1c7d8903e06f0106f2e8fcd152049d125e,Inventariado
+77,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-GDD-R00.webp,Imagen,316960,43c515f9e4ad8fa93e676f935e5710cdbf7b89d1bd77883c05c1397dee4ff332,Inventariado
+78,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-LISTADO-R00.webp,Imagen,375254,c9cf14474925ad56b3fec2d59c00090f704d782fed07626c4d9669cc56656d2f,Inventariado
+79,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-MARKETPLACE-M01-M15-R00.webp,Imagen,384744,19963dda678376249ca9d34fee76e4876635ef5425dafcee49ab6319674b2aa5,Inventariado
+80,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-MARKETPLACE-RECTOR-R00.webp,Imagen,400316,6ae936e0b59fbfb7f11ce6b969fa334ac66dee999c2a864e1f2933a10ce0d13b,Inventariado
+81,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-PLANOS-R00.webp,Imagen,358752,0c71f464cef5632282d58b284d32521134e13a825c960468d568d13d59d021f1,Inventariado
+82,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-PROVEEDORES-R00.webp,Imagen,297706,17329d4e91636bc3e75b1bb892962f4927cdb62bb3d75accd78ff5c310c097c1,Inventariado
+83,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-TEC-ECO-R00.webp,Imagen,350514,a7c812138edc5364479fbf44471df1c4ee6d31fd8371e08bf75263cada7c1ae3,Inventariado
+84,Lago de datos/10 Infografías/01_Infografias,INF-FL-OV-TESIS-R00.webp,Imagen,345858,7e4c3d5d355f24cf9572d1626d7200af642314ead47c7b94265a8f52f13bf9c4,Inventariado
+85,Lago de datos/10 Infografías/02_Documentos_control,ANALISIS_Y_REGISTRO_CHAT_FL_OV_R00.md,MD,2821,f6450021fbc46bbfc7e5768de1a4b34115d47b5373c4daf3238f01df9700d585,Inventariado
+86,Lago de datos/10 Infografías/02_Documentos_control,BIBLIOGRAFIA_FL_OV.md,MD,2263,5935c35249a445d1b7a9b27fb7191558bcdcb0ef409effaae3a5d8923fd508d6,Inventariado
+87,Lago de datos/10 Infografías/02_Documentos_control,DOCUMENTO_MAESTRO_URL_FL_OV.md,MD,2506,d881fd12cc6c822f9753517dc72da7642aff3937bca26878b1ab3995181945ea,Inventariado
+88,Lago de datos/10 Infografías/02_Documentos_control,GOBERNANZA_FL_OV_R00.md,MD,2263,5aac36d00ff66222c9529ceba7eec6bb43bc852e34edf3f564a37c2596bb3df9,Inventariado
+89,Lago de datos/10 Infografías/02_Documentos_control,INDICE_MAESTRO_FL_OV.md,MD,7600,1ddb24e4a21b8d4959d1e1d08e39522df8fcb1417f5c9b2d39df769d21528ef9,Inventariado
+90,Lago de datos/10 Infografías/laminas,INF-FL-E01-LISTADO-R00.png,Imagen,95569,031eb6967d451a3ea53217ab6f27b0b5ca4c55d01681d0fa594b52d7b04f82c3,Inventariado
+91,Lago de datos/10 Infografías/laminas,INF-FL-E02-LISTADO-R00.png,Imagen,104164,76d013bb58b27fe86a16bf9ee9a2f8782cfc431d694dc048b4b19e9038007d92,Inventariado
+92,Lago de datos/10 Infografías/laminas,INF-FL-E03-LISTADO-R00.png,Imagen,105871,07c333e0c8a6e406f8ef789d1e69cb3f825a86fbb04923bef3e2cd3a116f05e8,Inventariado
+93,Lago de datos/10 Infografías/laminas,INF-FL-E04-LISTADO-R00.png,Imagen,98912,91b84ae7dc71a3ab1f00cac83b73f6253c5c633f7d85d6e7694a3156b0369ae9,Inventariado
+94,Lago de datos/10 Infografías/laminas,INF-FL-E05-LISTADO-R00.png,Imagen,105992,5c6148b3bd82673fe8847f6369b28f1476192f7e8e7af7c79c529108da2448f4,Inventariado
+95,Lago de datos/10 Infografías/laminas,INF-FL-E06-LISTADO-R00.png,Imagen,105981,861fe0c45b522e872a633fec5b42aa022e8c8c29ccbfb1c34a81a68d677d2c2f,Inventariado
+96,Lago de datos/10 Infografías/laminas,INF-FL-E07-LISTADO-R00.png,Imagen,102947,3a7b4f52a843e46063d312e93f3bff043df921697d4c17f59e0cbdb2618c8439,Inventariado
+97,Lago de datos/10 Infografías/laminas,INF-FL-E08-LISTADO-R00.png,Imagen,111298,159ea94c2128ca7da95de6842daba11737c415cd74d9e0da447277bae3d24417,Inventariado
+98,Lago de datos/10 Infografías/laminas,INF-FL-LISTADO-MASTER-R00.png,Imagen,86333,596d4985a0e42cb08867904ab60af9c2356eca5d90b22b3c8bd7f11f441636b8,Inventariado
+99,Lago de datos/11 Gemelos digitales documentales,GDD-FL-MASTER-001-R00.md,MD,102317,e55a1041790eb9d081363d4a352e5d7713a018a71f59b9db3cfa46710e1001e0,Inventariado
+100,Lago de datos/12 Tecnologías del ecosistema,TEC-ECO-FL-MASTER-001-R00.md,MD,43933,a4d3e975e6492ad622b3d3947c2df9228cea92649b84f608fe45c6a9ab636243,Inventariado
+101,Lago de datos/13 Planos de ingeniería,INV-PL-FL-R00.csv,CSV,14496,4a2980debd7410c8fcd65ed18f003a4fedde19c58b6990bb7bd1f5c5f59f7a89,Inventariado
+102,Lago de datos/13 Planos de ingeniería,PL-FL-CATALOGO-VISUAL-R00.zip,ZIP,4176824,79f4934e8223a4c237a379e7f2dd9117ad951526b5cd3a5f4acd3509e20f67af,Inventariado
+103,Lago de datos/13 Planos de ingeniería,PL-FL-MASTER-001-R00.md,MD,27213,9b0192f1c865744556e2ad1af7ad5ad744c139bb0fa4c1b0dd6677e08e0bd0fe,Inventariado
+104,Lago de datos/13 Planos de ingeniería/fuentes,FL_ACT_R00.md,MD,3295,ead9769ececeeb161619b03b47ab2c34052635ef81da57e1707f01c76165bd3c,Copia idéntica de Raíz/FL_ACT_R00.md
+105,Lago de datos/13 Planos de ingeniería/fuentes,FL_PL_R00.md,MD,10508,f242ab1fe5e83759764a44ae2c1311ed96586fdb1c18c97ae152b3965a4adef0,Copia idéntica de Raíz/FL_PL_R00.md
+106,Lago de datos/13 Planos de ingeniería/fuentes,INF-FL-PL-MASTER-R00.png,Imagen,2747703,4fdc3260bca4e21a16597f02f6533bf51d595fd398880f24e2d7cd8d0ec068ee,Copia idéntica de Raíz/INF-FL-PL-MASTER-R00.png
+107,Lago de datos/13 Planos de ingeniería/laminas,INF-PL-FL-E01-LISTADO-R00.png,Imagen,173241,23d49fdf95778bba2bdd983ef488523efa18808987d92848e44b5951753f1637,Inventariado
+108,Lago de datos/13 Planos de ingeniería/laminas,INF-PL-FL-E02-LISTADO-R00.png,Imagen,191832,8ee1ac790653d17c9ddde75518fd53f61679e905f887ecbd15bb5df646506b09,Inventariado
+109,Lago de datos/13 Planos de ingeniería/laminas,INF-PL-FL-E03-LISTADO-R00.png,Imagen,198993,aff17e286d341ca3639e00c457829e6a1f297b30fbcdee1f3e79cbed41536b27,Inventariado
+110,Lago de datos/13 Planos de ingeniería/laminas,INF-PL-FL-E04-LISTADO-R00.png,Imagen,176586,5b0dcd5a43ef3b4b326c5da1718671246250ecb17d345490a2e8f898d1c4d6c3,Inventariado
+111,Lago de datos/13 Planos de ingeniería/laminas,INF-PL-FL-E05-LISTADO-R00.png,Imagen,198062,d7832fa04114c5f0c3aaa9a99ec7b5cccb33d76fb4f29ad6c6c627bfa4b2be84,Inventariado
+112,Lago de datos/13 Planos de ingeniería/laminas,INF-PL-FL-E06-LISTADO-R00.png,Imagen,204367,216a68091cc313bb2f0d6fe6bade15146555be33beb130e5c96fdf02bdf6a9cd,Inventariado
+113,Lago de datos/13 Planos de ingeniería/laminas,INF-PL-FL-E07-LISTADO-R00.png,Imagen,191583,c734e69378435a68aeebfaed0b4883a8d15853665faf1b9f580a443408016b43,Inventariado
+114,Lago de datos/13 Planos de ingeniería/laminas,INF-PL-FL-E08-LISTADO-R00.png,Imagen,215058,9198ac88da33e948f53f5875ade91c69ef9e93e1854ddf48fd0871e8993863fe,Inventariado
+115,Lago de datos/13 Planos de ingeniería/laminas,INF-PL-FL-LISTADO-MASTER-R00.png,Imagen,140262,54675965cf67c9959ac8fbd07c258dc71a2431a4fd7873a38871c9e6121f580b,Inventariado
+116,Lago de datos/14 Fichas técnicas,FT-FL-MASTER-001-R00.md,MD,34233,d9d379ca5ec4e9505181cc0003775d64141e3c8bc19756eedbc5e9cb62c55e79,Inventariado
+117,Lago de datos/15 Balances metalúrgicos muestreo y laboratorio,BAL-LAB-FL-MASTER-001-R00.md,MD,42200,2d6f71d35fd7991feb93a09170685a6652dcadff6937d55160cf9879154be08f,Inventariado
+118,Lago de datos/16 Proveedores,PROV-FL-MASTER-001-R00.md,MD,16534,4396902a77a321130254f588fb0c244152accf439662a606e1dfb23298f769e6,Inventariado
+119,Lago de datos/17 Software Marketplace rector,SW-ECO-FL-MASTER-001-R00.md,MD,74322,22a1a3b1e62e2f09c53c8cdfa4e3141aac44cd4d5775d52278ceeed72a174532,Inventariado
+120,Lago de datos/18 Módulos funcionales Marketplace,MKT-FL-MOD-MASTER-001-R00.md,MD,34671,a8b97e33d255d251c63e2ae2d89231ea8127fe3284c3e603cca0673016285783,Inventariado
